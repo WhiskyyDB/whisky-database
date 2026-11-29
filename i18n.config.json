@@ -22,5 +22,10 @@
   ],
   "header_switcher": [
     {"selector": "#main-navigation nav.nav-links", "position": "after"}
-  ]
+  ],
+  "index": {
+    "prune": ["spirits/*.html", "distilleries/*.html"],
+    "keep": "scripts/index-keep.txt",
+    "locale_coverage": 1.0
+  }
 }

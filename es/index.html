@@ -23,6 +23,7 @@
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="pt_BR">
 <script src="/i18n/i18n.js?v=5" defer></script>
+<script src="/i18n/attribution.js?v=1" defer></script>
 <!-- /i18n:alternates -->
 <!-- OpenGraph Metadata -->
 <meta content="WhiskyDB — Base de datos de whisky y whiskey: 3.742 embotellados" property="og:title"/>
@@ -40,14 +41,41 @@
 <meta content="#0a0b0d" name="theme-color"/>
 <!-- Styles -->
 <link href="/index.css?v=herogrid1" rel="stylesheet"/>
+<!-- Product-page sections (overview, fields, counts, license) and footer column titles; kept
+         inline so index.css (cached immutable) needs no new version. -->
+<style>
+      .prose-block{max-width:860px;margin:0 auto;color:var(--text-muted);line-height:1.7}
+      .prose-block p{margin:0 0 18px}
+      .prose-block h3{font-size:1.35rem;margin:36px 0 14px}
+      .prose-block a{color:var(--gold-highlight);text-decoration:underline}
+      .prose-block code{font-family:var(--font-mono);font-size:.88em;color:#e2c044}
+      .overview-section .arch-card h3{font-size:1.15rem;margin-bottom:10px}
+      .spec-table-wrap{overflow-x:auto;margin:0 0 18px;border:1px solid var(--border-gold);border-radius:12px}
+      .spec-table{width:100%;border-collapse:collapse;font-size:.92rem}
+      .spec-table th,.spec-table td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border-subtle)}
+      .spec-table th{color:var(--text-main);font-weight:600;background:rgba(243,182,76,.06)}
+      .spec-table tr:last-child td{border-bottom:0}
+      .spec-list{margin:0 0 18px;padding-left:20px}
+      .spec-list li{margin-bottom:8px}
+      .link-column h3.link-column-title{font-size:1rem;margin-bottom:8px;color:var(--text-main)}
+      @media (max-width:640px){.spec-table{font-size:.85rem}.spec-table th,.spec-table td{padding:8px 10px}}
+    </style>
 <!-- JSON-LD Schema.org Dataset, FAQPage, ItemList, and BreadcrumbList Metadata -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "WhiskyDB: catálogo global de destilados premium y valoraciones",
-  "description": "Catálogo con procedencia rastreada de whiskies y destilados premium: embotellados con tipo, ABV, volumen y código de barras, sus productores y marcas, vínculos de barrica derivados por reglas e índices mensuales de subastas por destilería. Cada fila de embotellado, productor, vínculo de barrica y precio indica su fuente.",
+  "alternateName": "WhiskyDB",
+  "description": "Catálogo con procedencia rastreada de whiskies y destilados premium: embotellados con tipo, ABV, volumen y código de barras, sus productores y marcas, vínculos de barrica derivados por reglas e índices mensuales de subastas por destilería (la puja ganadora media de WhiskyHunter por destilería y mes, nunca precios de botellas). Cada fila de embotellado, productor, vínculo de barrica y precio nombra su fuente. El conjunto de datos completo se entrega como base SQLite con un volcado SQL y exportaciones CSV y JSON; una muestra CSV gratuita muestra el esquema.",
   "url": "https://whiskydb.dataengineered.io/es/",
+  "sameAs": [
+    "https://www.kaggle.com/datasets/dataengineered/whiskydb-fine-spirits-sample",
+    "https://huggingface.co/datasets/Ichlibitiche/whiskydb-fine-spirits-sample",
+    "https://whiskydb.dataengineered.io/"
+  ],
+  "version": "2026.11",
+  "dateModified": "2026-11-02",
   "keywords": [
     "base de datos de whisky",
     "base de datos de whiskey",
@@ -65,18 +93,72 @@
   ],
   "creator": {
     "@type": "Organization",
-    "name": "WhiskyDB Initiative",
-    "url": "https://github.com/WhiskyyDB/whisky-database"
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
   },
-  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
+  },
+  "license": "https://whiskydb.dataengineered.io/#license",
+  "isAccessibleForFree": false,
   "variableMeasured": [
-    "spirit type and designation",
-    "age statement in years",
-    "alcohol by volume (ABV percentage)",
-    "cask maturation and finish lineage",
-    "distillery origin and region",
-    "normalized mash bill percentages (malt, corn, rye, wheat)",
-    "secondary market auction index in USD"
+    {
+      "@type": "PropertyValue",
+      "name": "name",
+      "description": "Nombre canónico del embotellado (escritura latina, depurado)."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "type",
+      "description": "Tipo de destilado, como Single Malt Scotch, Bourbon, Rye Whiskey, Irish Whiskey o Japanese Whisky."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "age",
+      "description": "Declaración de edad en años; vacía cuando el embotellado no lleva declaración de edad o la fuente no indica ninguna."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "abv",
+      "description": "Grado alcohólico (%); abv_source indica si lo declara la fuente o si es el valor por defecto documentado de 40.0."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "volume_ml",
+      "description": "Volumen de la botella en mililitros, solo cuando la fuente lo indica."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "ttb_id / ttb_class",
+      "description": "El ID y la clase de la etiqueta de EE. UU. tal como se registraron en el registro TTB COLA."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "style",
+      "description": "flavoured, liqueur o unflavoured, solo cuando una fuente lo indica; style_basis nombra esa fuente."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country",
+      "description": "País del productor tal como lo indica una fuente: donde se encuentra una destilería, la sede de una empresa o donde se elabora el whisky de una marca."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "founded_year",
+      "description": "Año de fundación de la destilería o de la empresa."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "price_benchmarks",
+      "description": "Índice mensual de subastas por destilería (puja ganadora media) en GBP y USD."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "primary_source_id / source_id",
+      "description": "Clave que remite al registro de procedencia data_sources."
+    }
   ],
   "spatialCoverage": [
     {
@@ -99,12 +181,44 @@
   "distribution": [
     {
       "@type": "DataDownload",
+      "name": "Muestra gratuita: spirits.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://github.com/WhiskyyDB/whisky-database/tree/main/samples"
+      "contentUrl": "https://whiskydb.dataengineered.io/samples/spirits.csv",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Muestra gratuita: distilleries.csv",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://whiskydb.dataengineered.io/samples/distilleries.csv",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/"
     }
   ],
-  "inLanguage": "es",
-  "sameAs": "https://whiskydb.dataengineered.io/"
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Standard Catalog, pago único",
+      "price": "49.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "url": "https://buy.stripe.com/eVq3cw4p2afccI382s38401?client_reference_id=whiskydb_es_home"
+    },
+    {
+      "@type": "Offer",
+      "name": "Suscripción con actualización mensual",
+      "price": "49.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "billingDuration": "P1M"
+      },
+      "url": "https://buy.stripe.com/bJeaEY6xa1IG7nJaaA38402?client_reference_id=whiskydb_es_home"
+    }
+  ],
+  "inLanguage": "es"
 }
 </script>
 <script type="application/ld+json">
@@ -142,6 +256,30 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Las recetas de grano proceden únicamente de especificaciones publicadas por el productor y existen para un puñado de embotellados. Los vínculos de barrica los publica el productor o se derivan por reglas: una palabra clave de barrica completa en el nombre del embotellado (como Sherry o Port), o el requisito legal estadounidense de que el bourbon y el whiskey de centeno maduren en roble nuevo carbonizado (27 CFR 5.143). Cada fila de embotellado, productor, vínculo de barrica, receta de grano, nota de cata y precio lleva un ID de fuente que remite al registro de procedencia data_sources (primary_source_id en los destilados, source_id en las demás tablas). Salvo el valor predeterminado documentado de 40.0 de ABV, cuando ninguna fuente indica un volumen de botella, una declaración de edad, una receta de grano o un vínculo de barrica, el campo queda vacío en lugar de suponerse."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué diferencia hay entre la compra de pago único y la suscripción mensual?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ambas cuestan $49 y entregan el mismo catálogo con la misma licencia comercial. La compra de pago único es la edición actual, un ZIP que descargas justo después del pago con Stripe. La suscripción, $49 al mes, entrega automáticamente cada actualización mensual mientras está activa; las ediciones que descargaste siguen con licencia si cancelas. La facturación anual está disponible a petición mediante el formulario de contacto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿En qué formatos se entrega el conjunto de datos completo y hay una API?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La descarga es un ZIP con una base de datos SQLite de 10 tablas, un volcado SQL portable, exportaciones CSV y JSON de las tablas de destilados, destilerías y referencias de precios, el diccionario de datos, un README con los recuentos de filas de la edición y la licencia comercial. No hay una API alojada: cargas los archivos en tu propia base de datos, almacén de datos o app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué licencia cubre el conjunto de datos completo y la muestra gratuita?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El conjunto de datos completo lleva la licencia comercial de WhiskyDB: una organización, uso interno y uso dentro de tus propios productos, sin reventa ni redistribución de los datos como producto independiente. La muestra gratuita y la documentación son CC BY-NC 4.0, y las taxonomías de barricas y sabores son CC BY 4.0. Los registros de Open Food Facts (ODbL) y Wikipedia (CC BY-SA) conservan sus condiciones de atribución y de compartir igual de origen."
       }
     }
   ],
@@ -307,7 +445,7 @@
 <nav class="nav-links">
 <a href="#features-section">Arquitectura</a>
 <a href="#live-demo-section">Muestra gratuita</a>
-<a href="/stats/">Estadísticas</a>
+<a href="/es/stats/">Estadísticas</a>
 <a href="#pricing-section">Precios</a>
 <a class="nav-btn-secondary" href="https://github.com/WhiskyyDB/whisky-database" target="_blank">GitHub</a>
 <a class="nav-btn-primary" href="#contact-section">Obtener los datos</a>
@@ -367,7 +505,7 @@
 <div class="hero-content">
 <div class="badge-pill">
 <span class="badge-dot"></span>
-<span>Versión Enterprise v1.0 • 8 fuentes de datos integradas</span>
+<span>Edición 2026.11 • 8 fuentes de datos integradas</span>
 </div>
 <h1 class="hero-title">
                         La base de datos estructurada canónica de <span class="text-gradient">destilados premium de todo el mundo</span>
@@ -431,6 +569,119 @@
 </div>
 </div>
 </section>
+<!-- Product overview: what the dataset is and who it is for. Figures here are checked by
+             scripts/check_claims.py against stats/data.json, like the hero and FAQ figures. -->
+<section class="overview-section" id="overview-section">
+<div class="section-container">
+<div class="section-header text-center">
+<h2 class="section-title">Qué es <span class="text-gradient">WhiskyDB</span></h2>
+<p class="section-subtitle">Un conjunto de datos relacional de whisky y whiskey: embotellados, los productores y marcas que hay detrás y un índice mensual de subastas por destilería.</p>
+</div>
+<div class="prose-block">
+<p>WhiskyDB es una base de datos descargable de embotellados de whisky y whiskey, de los productores y marcas que hay detrás y de un índice mensual de subastas por destilería. La edición 2026.11 contiene 3.742 embotellados y 2.943 productores y marcas de 30+ países. También conserva las 273 denominaciones protegidas de bebidas espirituosas del registro de IG de la UE; una denominación es un lugar de origen protegido, no una empresa, por lo que nunca se cuenta como productor. Los datos se construyen a partir de 8 fuentes abiertas, entre ellas el registro de etiquetas de EE. UU. (TTB COLA), Open Food Facts, Wikipedia, UK Companies House, el registro eAmbrosia de la UE y las estadísticas de subastas de WhiskyHunter, y cada fila de embotellado, productor, vínculo de barrica y precio nombra su fuente.</p>
+<p>Es un conjunto de datos de catálogo e índice de mercado. Destaca en la identidad del producto (nombres, tipos de destilado, códigos de barras e ID de etiqueta de EE. UU.), en la amplitud de productores y en un largo historial mensual de subastas. No es un conjunto de datos de notas de cata y no contiene precios de botellas: las cifras de subasta son índices por destilería. La cobertura de campos que aparece más abajo indica qué está completo y qué es escaso, para que puedas comprobar los campos que necesitas antes de comprar.</p>
+</div>
+<div class="architecture-grid mt-12">
+<div class="arch-card glass-card">
+<h3>Software de carta de bar y hostelería</h3>
+<p>Nombres de embotellados limpios, tipos de destilado, ABV, volúmenes de botella indicados y códigos de barras, para hacer corresponder un inventario de barra o un catálogo de punto de venta con un registro por embotellado.</p>
+</div>
+<div class="arch-card glass-card">
+<h3>Apps de colección y descubrimiento</h3>
+<p>Un código de barras o ID de etiqueta de EE. UU. en el 99% de los embotellados para identificarlos escaneando, con un vínculo al productor o marca y a su país cuando una fuente lo indica.</p>
+</div>
+<div class="arch-card glass-card">
+<h3>Análisis de mercado e inversión</h3>
+<p>La puja ganadora media mensual de 77 destilerías de subastas de 2005 a 2024, para estudios de tendencias, índices y precio frente a edad a nivel de destilería.</p>
+</div>
+<div class="arch-card glass-card">
+<h3>Motores de recomendación, ML y RAG</h3>
+<p>Taxonomías abiertas de barricas y sabores, y un registro de procedencia detrás de cada fila, para que un modelo o un agente pueda citar de dónde viene cada dato.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Fields and tables, from DATA_DICTIONARY.md. Coverage = share of the full dataset with a
+             non-empty, non-default value. -->
+<section class="fields-section" id="fields-section">
+<div class="section-container">
+<div class="section-header text-center">
+<h2 class="section-title">Campos y <span class="text-gradient">tablas</span></h2>
+<p class="section-subtitle">La muestra gratuita y el conjunto de datos completo comparten las mismas columnas. La cobertura es la proporción del conjunto completo con un valor que no está vacío ni es un valor por defecto.</p>
+</div>
+<div class="prose-block">
+<h3>spirits: una fila por embotellado</h3>
+<div class="spec-table-wrap">
+<table class="spec-table">
+<thead><tr><th>Columna</th><th>Tipo</th><th>Descripción</th><th>Cobertura</th></tr></thead>
+<tbody>
+<tr><td><code>spirit_id</code></td><td>integer</td><td>Clave primaria estable</td><td>100%</td></tr>
+<tr><td><code>name</code></td><td>string</td><td>Nombre canónico del embotellado (escritura latina, depurado)</td><td>100%</td></tr>
+<tr><td><code>type</code></td><td>enum</td><td>Tipo de destilado, como Single Malt Scotch, Bourbon, Rye Whiskey, Irish Whiskey o Japanese Whisky</td><td>100%</td></tr>
+<tr><td><code>age</code></td><td>integer</td><td>Declaración de edad en años; vacía cuando el embotellado no lleva declaración de edad o la fuente no indica ninguna</td><td>&lt;1%</td></tr>
+<tr><td><code>abv</code></td><td>float</td><td>Grado alcohólico (%); el <code>abv_source</code> del conjunto de datos completo indica de dónde procede (etiqueta, productor, Open Food Facts o nombre del producto), y el resto lleva el valor por defecto documentado de 40.0</td><td>27% indicado por la fuente</td></tr>
+<tr><td><code>volume_ml</code></td><td>integer</td><td>Volumen de la botella en mililitros, solo cuando la fuente lo indica; los registros del registro de etiquetas de EE. UU. no indican ninguno</td><td>7%</td></tr>
+<tr><td><code>source_name</code>, <code>source_url</code></td><td>string</td><td>La fuente del registro y su endpoint</td><td>100%</td></tr>
+</tbody>
+</table>
+</div>
+<p>En el conjunto de datos completo, cada embotellado lleva además su código de barras o ID de etiqueta de EE. UU., el ID y la clase de la etiqueta de EE. UU. tal como se registraron (<code>ttb_id</code>, <code>ttb_class</code>), un indicador de ausencia de declaración de edad, un vínculo a su productor o marca (vacío cuando no hay un productor verificado vinculado, nunca adivinado), <code>style</code> con su base (108 whiskies aromatizados y 17 licores de whisky, tal como los indica una fuente) y <code>primary_source_id</code> que remite al registro de procedencia.</p>
+<h3>distilleries: productores y marcas</h3>
+<div class="spec-table-wrap">
+<table class="spec-table">
+<thead><tr><th>Columna</th><th>Tipo</th><th>Descripción</th><th>Cobertura</th></tr></thead>
+<tbody>
+<tr><td><code>distillery_id</code></td><td>integer</td><td>Clave primaria estable</td><td>100%</td></tr>
+<tr><td><code>name</code></td><td>string</td><td>Nombre del productor, destilería, marca o empresa; el registro de etiquetas de EE. UU., Open Food Facts y la lista de marcas de Wikipedia dan nombres de marcas, no de productores</td><td>100%</td></tr>
+<tr><td><code>country</code></td><td>string</td><td>Donde se encuentra una destilería, la sede de una empresa o donde se elabora el whisky de una marca, tal como lo indica una fuente; Global cuando el conjunto de datos no tiene un único país indicado, nunca un país en el que el producto solo se vende</td><td>98% específico</td></tr>
+<tr><td><code>region</code></td><td>string</td><td>Región o localidad tal como la indica la fuente, como Islay, Kentucky o una categoría de IG</td><td>según la fuente</td></tr>
+<tr><td><code>founded_year</code></td><td>integer</td><td>Año de fundación de la destilería o de la empresa (conjunto de datos completo)</td><td>23%</td></tr>
+</tbody>
+</table>
+</div>
+<h3>La base SQLite completa: 10 tablas</h3>
+<ul class="spec-list">
+<li><code>spirits</code> y <code>distilleries</code>, como arriba, más <code>brands</code> para la propiedad de las marcas (por ejemplo Lagavulin → Diageo).</li>
+<li><code>price_benchmarks</code>: el índice mensual de subastas por destilería en GBP y USD, una fila por embotellado vinculado y mes.</li>
+<li><code>spirit_casks</code>: 1.200+ correspondencias destilado↔barrica de maduración, derivadas por reglas a partir de los nombres de producto y de la normativa de etiquetado de EE. UU., o publicadas por el productor, sobre la <code>cask_taxonomy</code> de 3 niveles.</li>
+<li><code>mash_bills</code>, <code>spirit_tasting_notes</code> y <code>flavor_taxonomy</code>: composiciones de grano publicadas por el productor y etiquetas de sabor estandarizadas, que solo existen para un puñado de embotellados emblemáticos.</li>
+<li><code>data_sources</code>: el registro de procedencia, con el nombre, el endpoint, las notas de licencia y la marca de tiempo de acceso de cada fuente.</li>
+</ul>
+<p>Cada columna está documentada en el <a href="/DATA_DICTIONARY.md">diccionario de datos</a>, y cada fuente y su licencia en <a href="/SOURCES.md">SOURCES.md</a>.</p>
+</div>
+</div>
+</section>
+<!-- Row counts and update date: checked against stats/data.json by scripts/check_claims.py
+             (README's linked-bottlings count and the cask-mapping floor are checked by hand). -->
+<section class="counts-section" id="counts-section">
+<div class="section-container">
+<div class="section-header text-center">
+<h2 class="section-title">Recuentos de filas y <span class="text-gradient">actualizaciones</span></h2>
+<p class="section-subtitle">Lo que contiene la edición actual, contado con SQL sobre la base de datos publicada.</p>
+</div>
+<div class="prose-block">
+<div class="spec-table-wrap">
+<table class="spec-table">
+<thead><tr><th>Qué</th><th>Edición 2026.11</th></tr></thead>
+<tbody>
+<tr><td>Destilados y embotellados</td><td>3.742</td></tr>
+<tr><td>Productores y marcas</td><td>2.943</td></tr>
+<tr><td>Denominaciones IG de la UE, separadas de los productores</td><td>273</td></tr>
+<tr><td>Referencias de subastas por destilería y mes</td><td>7.457</td></tr>
+<tr><td>Destilerías del índice de subastas</td><td>77</td></tr>
+<tr><td>Filas de precios de subasta, una por embotellado vinculado y mes</td><td>22.270</td></tr>
+<tr><td>Historial de subastas</td><td>229 meses, 2005-11 → 2024-11</td></tr>
+<tr><td>Embotellados vinculados al índice de subastas</td><td>307</td></tr>
+<tr><td>Correspondencias destilado↔barrica de maduración</td><td>1.200+</td></tr>
+<tr><td>Taxonomías abiertas</td><td>14 estilos de barrica · 15 descriptores de sabor</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Última actualización y calendario de actualizaciones</h3>
+<p>La edición actual es la 2026.11, publicada por la actualización mensual del 2026-11-02. Cada actualización mensual consulta el registro de etiquetas de EE. UU. (TTB COLA) en busca de nuevas aprobaciones de etiquetas, lee los detalles de las etiquetas según lo permite la cuota del registro, añade nuevos meses de subastas de WhiskyHunter y vuelve a derivar los vínculos de barrica; las demás fuentes se recorren de nuevo en actualizaciones completas manuales. Los recuentos cambian con cada edición, y las cifras de esta página se comparan con las estadísticas publicadas antes de actualizar la página. Las cifras agregadas de la base de datos completa están en la <a href="/es/stats/">página de estadísticas</a>.</p>
+</div>
+</div>
+</section>
 <!-- Section 2: Free sample explorer. app.js renders the rows of samples/spirits.csv as
              published (no value is typed into the page or the script) and, for bottlings linked to a
              distillery of the public auction index, that distillery's figure from stats/data.json. -->
@@ -487,7 +738,7 @@
 <!-- Populated by app.js from samples/spirits.csv -->
 </div>
 <p class="text-muted" id="demo-note" style="margin-top: 24px; font-size: 0.85rem; line-height: 1.6;">
-                        WhiskyDB no contiene precios de botellas. La cifra de subasta de una tarjeta es la puja ganadora media de la destilería vinculada en el último año de los datos (WhiskyHunter, como en la <a href="/stats/#distilleries" style="text-decoration:underline;">página de estadísticas</a>), no un precio de esa botella; solo aparece en embotellados vinculados a una destilería que figura allí. Un ABV de 40,0% también puede ser el valor predeterminado documentado cuando la fuente no indica ninguno. El tamaño de botella de 700 ml de las filas de WhiskyDB Curated Seed de esta muestra es un valor predeterminado antiguo: el conjunto de datos completo ahora deja el volumen vacío cuando la fuente no indica ninguno.
+                        WhiskyDB no contiene precios de botellas. La cifra de subasta de una tarjeta es la puja ganadora media de la destilería vinculada en el último año de los datos (WhiskyHunter, como en la <a href="/es/stats/#distilleries" style="text-decoration:underline;">página de estadísticas</a>), no un precio de esa botella; solo aparece en embotellados vinculados a una destilería que figura allí. Un ABV de 40,0% también puede ser el valor predeterminado documentado cuando la fuente no indica ninguno. El tamaño de botella de 700 ml de las filas de WhiskyDB Curated Seed de esta muestra es un valor predeterminado antiguo: el conjunto de datos completo ahora deja el volumen vacío cuando la fuente no indica ninguno.
                     </p>
 </div>
 </div>
@@ -600,6 +851,28 @@
 </div>
 </div>
 </section>
+<!-- What the download contains (build_delivery.py in the private pipeline) and the license
+             summary (COMMERCIAL_LICENSE.md, shipped in the ZIP). The Dataset JSON-LD links #license. -->
+<section class="license-section" id="license">
+<div class="section-container">
+<div class="section-header text-center">
+<h2 class="section-title">Qué recibes y la <span class="text-gradient">licencia</span></h2>
+<p class="section-subtitle">Un ZIP por edición, entregado justo después del pago con Stripe, con una licencia comercial de DataEngineered.</p>
+</div>
+<div class="prose-block">
+<h3>Qué contiene la descarga</h3>
+<ul class="spec-list">
+<li><code>whiskydb.sqlite</code>: la base relacional de 10 tablas, y <code>whiskydb.sql</code>, un volcado SQL portable de ella.</li>
+<li>Exportaciones CSV y JSON de las tablas de destilados, destilerías y referencias de precios.</li>
+<li>El diccionario de datos, un README con los recuentos de filas y la cobertura de la edición, y la licencia comercial.</li>
+</ul>
+<p>No hay una API alojada: cargas los archivos en tu propia base de datos, almacén de datos o app. La compra de pago único entrega la edición actual; la suscripción entrega automáticamente cada actualización mensual mientras está activa.</p>
+<h3>Condiciones de la licencia</h3>
+<p>Una compra cubre una organización. Puedes usar los datos internamente para cualquier fin lícito, incluidos el análisis, la investigación y el entrenamiento de ML; integrarlos en tus propias aplicaciones, productos y servicios, también comerciales, siempre que el propio conjunto de datos no sea el producto que se revende; y publicar obras derivadas como gráficos, modelos, estadísticas agregadas y funciones de apps. No puedes revender, sublicenciar ni redistribuir el conjunto de datos, ni una parte sustancial de él, como producto de datos independiente, ni compartir los archivos de descarga fuera de tu organización. Las ediciones que descargaste mientras tenías licencia siguen con licencia; una suscripción vencida solo pone fin al acceso a nuevas ediciones. Para varias entidades o para redistribución, usa el <a href="#contact-section">formulario de contacto</a>.</p>
+<p>Los registros de Open Food Facts (ODbL) y Wikipedia (CC BY-SA) conservan sus condiciones de atribución y de compartir igual de origen, y la fuente de cada fila indica cuál se aplica. La muestra gratuita y la documentación son CC BY-NC 4.0; las taxonomías abiertas de barricas y sabores son CC BY 4.0 y pueden usarse comercialmente con atribución.</p>
+</div>
+</div>
+</section>
 <!-- Section § 04: Frequently Asked Questions -->
 <section class="faq-section" id="faq-section" style="padding: 80px 0; border-top: 1px solid rgba(212,175,55,0.15);">
 <div class="section-container">
@@ -623,6 +896,18 @@
 <div class="faq-item glass-card" style="padding: 24px; border-radius: 12px; border: 1px solid rgba(212,175,55,0.2);">
 <h3 style="font-size: 1.15rem; color: #d4af37; margin-bottom: 8px;">¿De dónde proceden las recetas de grano y los vínculos de barrica de WhiskyDB?</h3>
 <p style="color: #949ab1; font-size: 0.95rem; line-height: 1.6;">Las recetas de grano proceden únicamente de especificaciones publicadas por el productor y existen para un puñado de embotellados. Los vínculos de barrica los publica el productor o se derivan por reglas: una palabra clave de barrica completa en el nombre del embotellado (como Sherry o Port), o el requisito legal estadounidense de que el bourbon y el whiskey de centeno maduren en roble nuevo carbonizado (27 CFR 5.143). Cada fila de embotellado, productor, vínculo de barrica, receta de grano, nota de cata y precio lleva un ID de fuente que remite al registro de procedencia data_sources (primary_source_id en los destilados, source_id en las demás tablas). Salvo el valor predeterminado documentado de 40.0 de ABV, cuando ninguna fuente indica un volumen de botella, una declaración de edad, una receta de grano o un vínculo de barrica, el campo queda vacío en lugar de suponerse.</p>
+</div>
+<div class="faq-item glass-card" style="padding: 24px; border-radius: 12px; border: 1px solid rgba(212,175,55,0.2);">
+<h3 style="font-size: 1.15rem; color: #d4af37; margin-bottom: 8px;">¿Qué diferencia hay entre la compra de pago único y la suscripción mensual?</h3>
+<p style="color: #949ab1; font-size: 0.95rem; line-height: 1.6;">Ambas cuestan $49 y entregan el mismo catálogo con la misma licencia comercial. La compra de pago único es la edición actual, un ZIP que descargas justo después del pago con Stripe. La suscripción, $49 al mes, entrega automáticamente cada actualización mensual mientras está activa; las ediciones que descargaste siguen con licencia si cancelas. La facturación anual está disponible a petición mediante el formulario de contacto.</p>
+</div>
+<div class="faq-item glass-card" style="padding: 24px; border-radius: 12px; border: 1px solid rgba(212,175,55,0.2);">
+<h3 style="font-size: 1.15rem; color: #d4af37; margin-bottom: 8px;">¿En qué formatos se entrega el conjunto de datos completo y hay una API?</h3>
+<p style="color: #949ab1; font-size: 0.95rem; line-height: 1.6;">La descarga es un ZIP con una base de datos SQLite de 10 tablas, un volcado SQL portable, exportaciones CSV y JSON de las tablas de destilados, destilerías y referencias de precios, el diccionario de datos, un README con los recuentos de filas de la edición y la licencia comercial. No hay una API alojada: cargas los archivos en tu propia base de datos, almacén de datos o app.</p>
+</div>
+<div class="faq-item glass-card" style="padding: 24px; border-radius: 12px; border: 1px solid rgba(212,175,55,0.2);">
+<h3 style="font-size: 1.15rem; color: #d4af37; margin-bottom: 8px;">¿Qué licencia cubre el conjunto de datos completo y la muestra gratuita?</h3>
+<p style="color: #949ab1; font-size: 0.95rem; line-height: 1.6;">El conjunto de datos completo lleva la licencia comercial de WhiskyDB: una organización, uso interno y uso dentro de tus propios productos, sin reventa ni redistribución de los datos como producto independiente. La muestra gratuita y la documentación son CC BY-NC 4.0, y las taxonomías de barricas y sabores son CC BY 4.0. Los registros de Open Food Facts (ODbL) y Wikipedia (CC BY-SA) conservan sus condiciones de atribución y de compartir igual de origen.</p>
 </div>
 </div>
 </div>
@@ -700,23 +985,23 @@
 </div>
 <div class="footer-links">
 <div class="link-column">
-<h4>Arquitectura</h4>
+<h3 class="link-column-title">Arquitectura</h3>
 <a href="#features-section">Fuentes de datos</a>
 <a href="#features-section">Motor de normalización</a>
 <a href="#features-section">Registro de procedencia</a>
 <a href="#features-section">Taxonomía de barricas</a>
 </div>
 <div class="link-column">
-<h4>Productos</h4>
+<h3 class="link-column-title">Productos</h3>
 <a href="#contact-section">Solicitar el conjunto de datos</a>
-<a href="/stats/">Estadísticas de whisky &amp; índice de subastas</a>
+<a href="/es/stats/">Estadísticas de whisky &amp; índice de subastas</a>
 <a href="https://github.com/WhiskyyDB/whisky-database/tree/main/samples" target="_blank">Muestra pública gratuita (CSV)</a>
 <a href="https://huggingface.co/datasets/Ichlibitiche/whiskydb-fine-spirits-sample" rel="noopener" target="_blank">Conjunto de datos de muestra en Hugging Face</a>
 <a href="https://huggingface.co/spaces/Ichlibitiche/dataset-sample-explorers" rel="noopener" target="_blank">Explorador interactivo de la muestra</a>
 <a href="#pricing-section">Licencias Enterprise</a>
 </div>
 <div class="link-column">
-<h4>Código abierto</h4>
+<h3 class="link-column-title">Código abierto</h3>
 <a href="https://github.com/WhiskyyDB/whisky-database" target="_blank">Repositorio de GitHub</a>
 <a href="https://github.com/WhiskyyDB/whisky-database/issues" target="_blank">Gestor de incidencias</a>
 <a href="https://github.com/WhiskyyDB/whisky-database/blob/main/SOURCES.md" target="_blank">Fuentes y licencias</a>

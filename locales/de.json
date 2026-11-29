@@ -1,9 +1,33 @@
 {
+ "006c4e9c6c7c356f": {
+  "src": "Producer country as a source states it: where a distillery stands, a company's headquarters or where a brand's whisky is made.",
+  "t": "Land des Herstellers, wie eine Quelle es angibt: wo eine Brennerei steht, der Hauptsitz eines Unternehmens oder wo der Whisky einer Marke hergestellt wird.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "012e39c632028f55": {
   "src": "Provenance &amp; Ledger Source",
   "t": "Herkunft &amp; Registerquelle",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "013fe2c7ecb11913": {
+  "src": "Where the source states the ABV, the median bottling is <0>{1}</0> and <2>{3}</2> are bottled at {4} or above, cask-strength territory. The strongest on record is {5}. By type, {6} averages the highest at {7}.",
+  "t": "Wo die Quelle den Alkoholgehalt angibt, liegt die mittlere Abfüllung bei <0>{1}</0>, und <2>{3}</2> sind mit {4} oder mehr abgefüllt, also im Fassstärke-Bereich. Die stärkste erfasste Abfüllung hat {5}. Nach Typ hat {6} mit {7} den höchsten Durchschnitt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "03a9c995a6cebcf2": {
+  "src": "founded_year",
+  "t": "founded_year",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "0514bba4e9901fe1": {
+  "src": "Market and investment analytics",
+  "t": "Markt- und Investmentanalysen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "059e2257d14c924b": {
   "src": "Where do WhiskyDB's mash bills and cask links come from?",
@@ -29,6 +53,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "07d036ef16ef44f1": {
+  "src": "How strong the bottlings are",
+  "t": "Wie stark die Abfüllungen sind",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "09ca55ca52d207f2": {
+  "src": "Share",
+  "t": "Anteil",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0a0bb854543d9166": {
   "src": "Provenance Ledger",
   "t": "Herkunftsregister",
@@ -47,6 +83,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "0c1b45d5879f593c": {
+  "src": "{0} producers",
+  "t": "{0} Hersteller",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0d734dcb29c02802": {
   "src": "Woodford Reserve Kentucky Straight Bourbon",
   "t": "Woodford Reserve Kentucky Straight Bourbon",
@@ -64,6 +106,18 @@
   "t": "{0} Spirituosen und Abfüllungen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "0ed787ec187578e8": {
+  "src": "Bar-menu and hospitality software",
+  "t": "Software für Barkarten und Gastronomie",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "0ef6261a07fce026": {
+  "src": "Producers &amp; brands",
+  "t": "Hersteller &amp; Marken",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "0fccc8be4bee9205": {
   "src": "Powering AI agents, beverage analytics, secondary auction platforms, and hospitality tech with a fully provenance-tracked catalog of standardized spirit records, barcodes, cask links, and distillery-level auction indices.",
@@ -89,6 +143,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "1178cafbd64bbbfa": {
+  "src": "integer",
+  "t": "integer",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "11d624129e339a48": {
+  "src": "Company status as recorded by UK Companies House (Open Government Licence) for companies whose registered name or activity is whisky-related. Jurisdiction follows the company number prefix. Statuses other than Active and Dissolved (applied, registered) are counted in the total only.",
+  "t": "Unternehmensstatus laut UK Companies House (Open Government Licence) für Unternehmen, deren eingetragener Name oder Tätigkeit mit Whisky zu tun hat. Die Rechtsordnung folgt dem Präfix der Unternehmensnummer. Andere Status als Active und Dissolved (beantragt, eingetragen) werden nur in der Gesamtzahl gezählt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "120974e0da022daf": {
   "src": "{0} whisky and whiskey bottlings from {1} distilleries, with barcodes and {2} monthly distillery auction benchmarks. SQLite + CSV, free sample.",
   "t": "{0} Whisky- und Whiskey-Abfüllungen aus {1} Brennereien, mit Barcodes und {2} monatlichen Auktions-Benchmarks der Brennereien. SQLite + CSV, kostenlose Beispieldaten.",
@@ -112,6 +178,12 @@
   "t": "Whiskey-Datenbank",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "138313f2f6925ab0": {
+  "src": "Whisky in numbers",
+  "t": "Whisky in Zahlen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "13e4faf2ca57a16b": {
   "src": "whisky database",
@@ -137,6 +209,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "1547adc24ae87add": {
+  "src": "Same source and method as the index above: yearly mean of the distillery's monthly index values. {0} covers {1} months. Percentage change compares {2} with {3}.",
+  "t": "Gleiche Quelle und Methode wie beim Index oben: Jahresmittel der monatlichen Indexwerte der Brennerei. {0} umfasst {1} Monate. Die prozentuale Veränderung vergleicht {2} mit {3}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "1589b60a3b62a567": {
   "src": "Copy Code",
   "t": "Code kopieren",
@@ -149,6 +227,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "162013fe9c2df15f": {
+  "src": "{0} tops the {1} index at <2>{3}</2> per lot, ahead of {4} ({5}) and {6} ({7}). Over the last ten years {8} gained the most, <9>{10}</9> from {11} to {12}, while {13} moved {14}.",
+  "t": "{0} führt den Index {1} mit <2>{3}</2> pro Los an, vor {4} ({5}) und {6} ({7}). In den letzten zehn Jahren legte {8} am stärksten zu, <9>{10}</9> von {11} auf {12}, während sich {13} um {14} veränderte.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "170a475487d0c3a6": {
   "src": "— also {0}",
   "t": "— ebenfalls {0}",
@@ -160,6 +244,12 @@
   "t": "The Macallan {0} Year Old Sherry Oak",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "186147c556624ffa": {
+  "src": "Founding decades",
+  "t": "Gründungsjahrzehnte",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "18bc5956dbf1cc6c": {
   "src": "USA",
@@ -197,11 +287,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "1db6be29c2856a9f": {
+  "src": "Aggregate statistics computed from the full WhiskyDB snapshot: {0} bottlings, {1} producers and brands, and {2} monthly distillery auction benchmarks reaching back to {3}, every record traced to an open public source. Refreshed monthly. Every figure is free to cite, quote and embed with a link to this page.",
+  "t": "Aggregierte Statistiken aus dem vollständigen WhiskyDB-Snapshot: {0} Abfüllungen, {1} Hersteller und Marken und {2} monatliche Auktions-Benchmarks der Brennereien, die bis {3} zurückreichen, jeder Datensatz zu einer offenen öffentlichen Quelle zurückverfolgt. Monatlich aktualisiert. Jede Zahl darf mit einem Link auf diese Seite frei zitiert, übernommen und eingebettet werden.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "1df2346a136bf54d": {
+  "src": "{0} (GBP)",
+  "t": "{0} (GBP)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "1eff4b9b56af4a44": {
   "src": "Standardized provenance ledger record with quantitative ABV threshold, age statement, and source attribution.",
   "t": "Standardisierter Eintrag im Herkunftsregister mit quantitativem Alkoholgehalt, Altersangabe und Quellenzuordnung.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "1feada59550df37c": {
+  "src": "Dissolved",
+  "t": "Aufgelöst",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2086b21f8f492741": {
   "src": "Statistics",
@@ -215,6 +323,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "230b7757ef81efcd": {
+  "src": "Paste the snippet into your post. It links the chart back to this page, which is the only attribution we ask for.",
+  "t": "Fügen Sie das Snippet in Ihren Beitrag ein. Es verlinkt das Diagramm mit dieser Seite; das ist die einzige Namensnennung, um die wir bitten.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "234311a47a588792": {
+  "src": "What the current edition holds, counted with SQL on the published database.",
+  "t": "Was die aktuelle Edition enthält, mit SQL in der veröffentlichten Datenbank gezählt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2357294fca0b1957": {
   "src": "Powering AI agents, beverage analytics, secondary auction platforms, and hospitality tech with a fully provenance-tracked catalog of standardized spirit records, published mash bills, cask lineages, and real auction market indices.",
   "t": "Für KI-Agenten, Getränkeanalysen, Auktionsplattformen des Sekundärmarkts und Gastronomie-Technologie: ein Katalog standardisierter Spirituoseneinträge mit vollständig nachverfolgter Herkunft, veröffentlichten Maischerezepturen, Fassherkunft und realen Auktionsmarktindizes.",
@@ -227,11 +347,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "24169c0f9660ffaa": {
+  "src": "Source: WhiskyHunter open auction statistics, one distillery-level index value per month (mean winning bid at UK online whisky auctions, GBP), {0} to {1}. Each year is the mean of the distilleries' yearly means, every distillery weighted equally. Only the {2} distilleries with data in both {3} and {4} are included, so the index compares like with like; {5} is dropped as a partial year and {6} covers {7} months. This is a market-level index, never a bottle-specific price. Distilleries: Aberlour, Ardbeg, Balvenie, Bowmore, Bruichladdich, Bunnahabhain, Bushmills, Caol Ila, Cardhu, Cragganmore, Glen Grant, Glen Moray, Glendronach, Glendullan, Glenfarclas, Glenfiddich, Glenkinchie, Glenmorangie, Highland Park, Jack Daniel's, Knockando, Lagavulin, Laphroaig, Oban, Scapa, Talisker, Tamdhu, Woodford Reserve, Yamazaki.",
+  "t": "Quelle: offene Auktionsstatistiken von WhiskyHunter, ein Indexwert pro Brennerei und Monat (mittleres Höchstgebot bei britischen Online-Whiskyauktionen, GBP), {0} bis {1}. Jedes Jahr ist der Mittelwert der Jahresmittel der Brennereien, jede Brennerei gleich gewichtet. Nur die {2} Brennereien mit Daten sowohl in {3} als auch in {4} sind enthalten, sodass der Index Gleiches mit Gleichem vergleicht; {5} entfällt als unvollständiges Jahr, und {6} umfasst {7} Monate. Dies ist ein Index auf Marktebene, nie der Preis einer bestimmten Flasche. Brennereien: Aberlour, Ardbeg, Balvenie, Bowmore, Bruichladdich, Bunnahabhain, Bushmills, Caol Ila, Cardhu, Cragganmore, Glen Grant, Glen Moray, Glendronach, Glendullan, Glenfarclas, Glenfiddich, Glenkinchie, Glenmorangie, Highland Park, Jack Daniel's, Knockando, Lagavulin, Laphroaig, Oban, Scapa, Talisker, Tamdhu, Woodford Reserve, Yamazaki.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2446c639f9a4a8f9": {
   "src": "Download Sample",
   "t": "Beispieldaten herunterladen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "2452c12670456e18": {
+  "src": "Collection and discovery apps",
+  "t": "Sammlungs- und Entdeckungs-Apps",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "24a115433193c505": {
   "src": "Common inquiries regarding WhiskyDB normalization standards, schema, valuations, and licensing.",
@@ -245,11 +377,29 @@
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
  },
+ "26d9d43140a9d66c": {
+  "src": "The free sample and the full dataset share the same columns. Coverage is the share of the full dataset with a value that is neither empty nor a default.",
+  "t": "Die kostenlosen Beispieldaten und der vollständige Datensatz haben dieselben Spalten. Die Abdeckung ist der Anteil des vollständigen Datensatzes mit einem Wert, der weder leer noch ein Standardwert ist.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "26ec8d00fb6b5546": {
+  "src": "style",
+  "t": "style",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "279c1e3bac08cbe6": {
   "src": "Cask Maturation Filter",
   "t": "Filter für Fassreifung",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "27a489cdd7a8e20b": {
+  "src": "flavoured, liqueur or unflavoured, only where a source states it; style_basis names that source.",
+  "t": "flavoured, liqueur oder unflavoured, nur wo eine Quelle es angibt; style_basis nennt diese Quelle.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "27d6c449c9690b28": {
   "src": "Bottle Volume",
@@ -257,11 +407,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "27e07c63014e47b6": {
+  "src": "{0} Statistics {1} — Auction Price Index, Types, ABV | WhiskyDB",
+  "t": "{0}-Statistik {1}: Auktionspreisindex, Typen | WhiskyDB",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "280de24f813ea4c6": {
+  "src": "<0>{1}</0> of whisky-related companies registered in {2} have been dissolved, against {3} in {4}.",
+  "t": "<0>{1}</0> der in {2} eingetragenen Whisky-Unternehmen wurden aufgelöst, gegenüber {3} in {4}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "283be887285d4b4e": {
   "src": "Flavor Profile",
   "t": "Geschmacksprofil",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "28deb04a29075180": {
+  "src": "{0} accounts for <1>{2}</1> of producers with a stated country, {3} for {4} and {5} for {6} countries appear in total.",
+  "t": "{0} stellt <1>{2}</1> der Hersteller mit angegebenem Land, {3} {4} und {5} {6} Länder insgesamt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "2a545ee00e31d17c": {
+  "src": "<0>{1}</0> of the {2} bottlings are Bourbon and <3>{4}</3> are Scotch of some kind (single malt or blended); {5} are typed only as generic Whisky: no more specific type was recognised in their US label class (whisky specialties, flavored whisky and whisky liqueurs, but also corn, light, straight, malt, American single malt, blended, bottled-in-bond and imported whisky classes) or in their product record's category and name. <6>{7}</6> are flavoured whiskies and <8>{9}</8> whisky liqueurs, as a source states it.",
+  "t": "<0>{1}</0> der {2} Abfüllungen sind Bourbon und <3>{4}</3> sind Scotch in irgendeiner Form (Single Malt oder Blended); {5} sind nur als generischer Whisky typisiert: In ihrer US-Etikettenklasse (whisky specialties, flavored whisky und Whiskylikör, aber auch die Klassen corn, light, straight, malt, American single malt, blended, bottled-in-bond und imported whisky) oder in Kategorie und Namen ihres Produkteintrags wurde kein genauerer Typ erkannt. <6>{7}</6> sind aromatisierte Whiskys und <8>{9}</8> Whiskyliköre, wie eine Quelle es angibt.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2adf6f33a5dd65a1": {
   "src": "{0} is catalogued in WhiskyDB as a {1}, carrying a {2}-year age statement, bottled at {3} ABV, in a {4} ml bottle.",
@@ -269,17 +443,41 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "2b4b3ede043e803e": {
+  "src": "Spirit↔cask maturation mappings",
+  "t": "Zuordnungen Spirituose↔Reifungsfass",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2be3e9fe01c925d9": {
   "src": "It is distilled by {0} in {1}, {2}.",
   "t": "Destilliert von {0} in {1}, {2}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "2beb5698dc6152ea": {
+  "src": "<0>Reuse.</0> The figures and charts on this page are published under <1>CC BY {2}</1>: use them in articles, slides and posts with a link to {3}. The machine-readable version is <4>data.json</4>. Figures derived from WhiskyHunter, Companies House and Wikipedia retain those sources' attribution terms. The underlying row-level dataset is a separate <5>commercial product</5>.",
+  "t": "<0>Weiterverwendung.</0> Die Zahlen und Diagramme dieser Seite stehen unter <1>CC BY {2}</1>: Verwenden Sie sie in Artikeln, Präsentationen und Beiträgen mit einem Link auf {3}. Die maschinenlesbare Fassung ist <4>data.json</4>. Aus WhiskyHunter, Companies House und Wikipedia abgeleitete Zahlen behalten die Bedingungen zur Namensnennung dieser Quellen. Der zugrunde liegende Datensatz auf Zeilenebene ist ein separates <5>kommerzielles Produkt</5>.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "2c07a283c68b83c0": {
+  "src": "Producers are distilleries, brands, bottlers and whisky companies from label registries, corporate registries, Wikipedia lists and open product databases. The {0} protected spirit appellations of the EU GI register (Scotch Whisky, Cognac, Armagnac…) are in the dataset as places of origin, not producers, so they are left out here; {1} records whose country is Global are excluded. England &amp; Wales and Scotland follow UK Companies House jurisdictions. The country count splits labels that name several countries, merges name variants and counts the UK once. A producer's country is where a distillery stands, a company's headquarters or where a brand's whisky is made, as a source states it; never a country the product is merely sold in. An Open Food Facts producer carries the origin or headquarters a source states for it (its own Open Food Facts records, its US label or its Wikidata item), or none.",
+  "t": "Hersteller sind Brennereien, Marken, Abfüller und Whisky-Unternehmen aus Etikettenregistern, Handelsregistern, Wikipedia-Listen und offenen Produktdatenbanken. Die {0} geschützten Spirituosenbezeichnungen des EU-Registers der geografischen Angaben (Scotch Whisky, Cognac, Armagnac…) sind im Datensatz als Herkunftsorte enthalten, nicht als Hersteller, und bleiben hier daher außen vor; {1} Datensätze, deren Land Global ist, sind ausgeschlossen. England &amp; Wales und Scotland folgen den Rechtsordnungen von UK Companies House. Die Länderzählung trennt Angaben, die mehrere Länder nennen, führt Namensvarianten zusammen und zählt das Vereinigte Königreich einmal. Das Land eines Herstellers ist, wo eine Brennerei steht, der Hauptsitz eines Unternehmens oder wo der Whisky einer Marke hergestellt wird, wie eine Quelle es angibt; nie ein Land, in dem das Produkt lediglich verkauft wird. Ein Hersteller aus Open Food Facts trägt die Herkunft oder den Hauptsitz, den eine Quelle für ihn angibt (seine eigenen Open-Food-Facts-Einträge, sein US-Etikett oder sein Wikidata-Eintrag), oder keines.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2c21be3f68c25645": {
   "src": "Standard Catalog — {0} one-time, or {1} auto-delivered refresh",
   "t": "Standardkatalog — {0} einmalig oder {1} mit automatisch gelieferter Aktualisierung",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "2c8380a5289b741a": {
+  "src": "Bottlings with a stated ABV",
+  "t": "Abfüllungen mit angegebenem Alkoholgehalt",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2c9386f8e47da3ac": {
   "src": "ABV",
@@ -299,11 +497,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "2e14f172a0c89cdf": {
+  "src": "What WhiskyDB <0>Is</0>",
+  "t": "Was WhiskyDB <0>ist</0>",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "2e602670114225af": {
+  "src": "{0} to {1}",
+  "t": "{0} bis {1}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2ee372205e15d814": {
   "src": "Foreign Keys",
   "t": "Fremdschlüssel",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "304179f5e6b63232": {
+  "src": "What is in the catalogue",
+  "t": "Was der Katalog enthält",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "31c45926f495b9fd": {
   "src": "How does WhiskyDB verify distillery mash bills and cask lineages?",
@@ -322,6 +538,18 @@
   "t": "© {0} WhiskyDB Initiative. Beispieldaten &amp; Dokumentation: CC BY-NC {1}; Taxonomien: CC BY {2}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "324913c1fb87b6c3": {
+  "src": "The source of the record and its endpoint",
+  "t": "Die Quelle des Datensatzes und ihr Endpunkt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3274aa300be9cde1": {
+  "src": "<0>Questions or corrections:</0> <1>contact form</1> or whiskydb@dataengineered.io.",
+  "t": "<0>Fragen oder Korrekturen:</0> <1>Kontaktformular</1> oder whiskydb@dataengineered.io.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "32a5e72bb922184c": {
   "src": "Country of Origin",
@@ -347,6 +575,24 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "3377a81328d159e3": {
+  "src": "EU GI appellations, kept apart from producers",
+  "t": "EU-g.A.-Bezeichnungen, getrennt von den Herstellern",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3402da558071dd8d": {
+  "src": "Open taxonomies",
+  "t": "Offene Taxonomien",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "34a080438e15f8ca": {
+  "src": "Distillery-month auction benchmarks",
+  "t": "Auktions-Benchmarks pro Brennerei und Monat",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "34ac37f56e147bf6": {
   "src": "Back to home",
   "t": "Zurück zur Startseite",
@@ -370,6 +616,12 @@
   "t": "Sekundärmarkt-Benchmark",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "3833a0492feb8cfa": {
+  "src": "<0>Refresh.</0> The catalogue is refreshed monthly; this page and its charts are regenerated after each refresh, so figures move. Cite the snapshot date.",
+  "t": "<0>Aktualisierung.</0> Der Katalog wird monatlich aktualisiert; diese Seite und ihre Diagramme werden nach jeder Aktualisierung neu erzeugt, die Zahlen ändern sich also. Zitieren Sie das Datum des Snapshots.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "385b4b232f2a109b": {
   "src": "Most Popular",
@@ -407,11 +659,53 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "3b50eb5834795442": {
+  "src": "Dissolved share",
+  "t": "Anteil aufgelöst",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3b8e89814dbde09a": {
+  "src": "One ZIP per edition, delivered right after Stripe checkout, under a commercial license from DataEngineered.",
+  "t": "Ein ZIP pro Edition, direkt nach dem Stripe-Checkout geliefert, unter einer kommerziellen Lizenz von DataEngineered.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3c69f699f247dffd": {
+  "src": "The full SQLite build: {0} tables",
+  "t": "Die vollständige SQLite-Datenbank: {0} Tabellen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3c88af09a766de61": {
+  "src": "Producer, distillery, brand or company name; the US label registry, Open Food Facts and the Wikipedia brands list name brands, not producers",
+  "t": "Name des Herstellers, der Brennerei, der Marke oder des Unternehmens; das US-Etikettenregister, Open Food Facts und die Markenliste von Wikipedia nennen Marken, keine Hersteller",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "3ca16bfa962ecce0": {
   "src": "No matching spirit records found",
   "t": "Keine passenden Spirituoseneinträge gefunden",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "3cc7be1aca194a2b": {
+  "src": "Bottle volume in millilitres, only where the source states it.",
+  "t": "Flaschenvolumen in Millilitern, nur wo die Quelle es angibt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3d600b65432c1042": {
+  "src": "The monthly mean winning bid of {0} auction distilleries from {1} to {2}, for trend, index and price-versus-age studies at distillery level.",
+  "t": "Das monatliche mittlere Höchstgebot von {0} Auktionsbrennereien von {1} bis {2}, für Trend-, Index- und Preis-Alter-Studien auf Brennereiebene.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3deb7456519697ec": {
+  "src": "Type",
+  "t": "Typ",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "3e23bfee63e5f4c3": {
   "src": "Every whisky and whiskey bottling in WhiskyDB, each with its mash bill, cask lineage and auction benchmarks.",
@@ -425,11 +719,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "40a7a4a0a60611c1": {
+  "src": "Need the row-level data behind these numbers?",
+  "t": "Brauchen Sie die Daten auf Zeilenebene hinter diesen Zahlen?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "417efee6a0f6a90e": {
   "src": "Yes! You can immediately download our public CSV sample datasets (spirits.csv and distilleries.csv) from our open-source GitHub repository or explore them interactively via our Hugging Face Sample Explorer without requiring an API key.",
   "t": "Ja! Sie können unsere öffentlichen CSV-Beispieldatensätze (spirits.csv und distilleries.csv) sofort aus unserem Open-Source-Repository auf GitHub herunterladen oder sie interaktiv über unseren Hugging Face Sample Explorer erkunden – ganz ohne API-Schlüssel.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "429fd329fc035210": {
+  "src": "Producers and brands",
+  "t": "Hersteller und Marken",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "4343751ed602e161": {
+  "src": "Age statement in years; empty when the bottling has no age statement or the source states none",
+  "t": "Altersangabe in Jahren; leer, wenn die Abfüllung keine Altersangabe trägt oder die Quelle keine nennt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "4362c007db747545": {
+  "src": "Auction benchmarks",
+  "t": "Auktions-Benchmarks",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "460af7e47932896c": {
   "src": "Malted Barley",
@@ -442,6 +760,18 @@
   "t": "{0} Vol.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "46fe60f8be33acd6": {
+  "src": "Change {0} to {1}",
+  "t": "Veränderung {0} bis {1}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "490eab34e1615d8a": {
+  "src": "Where the producers and brands are",
+  "t": "Wo die Hersteller und Marken sitzen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4ca5b3b006b42d0b": {
   "src": "Deep Lineage Mapping",
@@ -460,6 +790,12 @@
   "t": "Torfrauch",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "4d75c4c2b89d753b": {
+  "src": "{0}: {1} spirit↔cask maturation mappings, derived by rule from product names and US labeling law, or producer-published, on the {2}-tier {3}.",
+  "t": "{0}: {1} Zuordnungen Spirituose↔Reifungsfass, regelbasiert aus Produktnamen und dem US-Kennzeichnungsrecht abgeleitet oder vom Hersteller veröffentlicht, auf der {2}-stufigen {3}.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4da6e1a9c8986fcf": {
   "src": "Source Authority",
@@ -533,6 +869,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "540ddf0198849ab2": {
+  "src": "In the full dataset, each bottling also carries its barcode or US label ID, the US label's ID and class as filed ({0}, {1}), a no-age-statement flag, a link to its producer or brand (empty where no verified producer is linked, never guessed), {2} with its basis ({3} flavoured whiskies and {4} whisky liqueurs, as a source states them) and {5} into the provenance ledger.",
+  "t": "Im vollständigen Datensatz trägt jede Abfüllung zusätzlich ihren Barcode oder ihre US-Etiketten-ID, die ID und Klasse des US-Etiketts wie eingereicht ({0}, {1}), ein Kennzeichen für fehlende Altersangabe, eine Verknüpfung zu ihrem Hersteller oder ihrer Marke (leer, wo kein verifizierter Hersteller verknüpft ist, nie geraten), {2} mit seiner Grundlage ({3} aromatisierte Whiskys und {4} Whiskyliköre, wie eine Quelle sie angibt) und {5} mit Verweis auf das Herkunftsregister.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "55f8ebc805e65b5b": {
+  "src": "Description",
+  "t": "Beschreibung",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "562c632bef401125": {
   "src": "<0>✓</0> Basic Distillery Metadata",
   "t": "<0>✓</0> Grundlegende Brennerei-Metadaten",
@@ -557,11 +905,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "57d7e4620e011cd5": {
+  "src": "distilleries: producers and brands",
+  "t": "distilleries: Hersteller und Marken",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "58818caefa087c8a": {
+  "src": "Highest ABV",
+  "t": "Höchster Alkoholgehalt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "589b3c98939b7434": {
   "src": "{0} — {1} distillery | WhiskyDB",
   "t": "{0} — Brennerei in {1} | WhiskyDB",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "58cc976f2049765b": {
+  "src": "Whisky in numbers: a {0} to {1} auction price index across {2} distilleries, distillery rankings, spirit types, ABV, producer countries and the craft boom, from {3} bottlings and {4} producers. Free to cite and embed.",
+  "t": "Whisky in Zahlen: Auktionspreisindex {0} bis {1} über {2} Brennereien, Rankings, Typen, Alkoholgehalt und Länder aus {3} Abfüllungen und {4} Herstellern.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "592221d6351ed897": {
   "src": "— neighbouring record",
@@ -581,6 +947,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "5a47aa87e17afdcd": {
+  "src": "Open cask and flavor taxonomies, and a provenance ledger behind every row, so a model or an agent can cite where each fact came from.",
+  "t": "Offene Fass- und Aromataxonomien und ein Herkunftsregister hinter jeder Zeile, damit ein Modell oder ein Agent angeben kann, woher jede Angabe stammt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "5aa6aa7172e7bed1": {
+  "src": "Auction price rows, one per linked bottling per month",
+  "t": "Zeilen mit Auktionspreisen, eine pro verknüpfter Abfüllung und Monat",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "5b49f92882b16b9b": {
   "src": "Download Public Sample",
   "t": "Öffentliche Beispieldaten herunterladen",
@@ -592,6 +970,12 @@
   "t": "Teil des DataEngineered-Katalogs →",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "5bb8c41bdd4e3f61": {
+  "src": "{0}: the monthly distillery auction index in GBP and USD, one row per linked bottling per month.",
+  "t": "{0}: der monatliche Auktionsindex pro Brennerei in GBP und USD, eine Zeile pro verknüpfter Abfüllung und Monat.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "5bdbfd7172940efc": {
   "src": "Spirit Designation",
@@ -617,11 +1001,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "5d1cc3c5c667a40e": {
+  "src": "Jurisdiction",
+  "t": "Rechtsordnung",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "5d57be975e9294fb": {
   "src": "<0>✕</0> Secondary Market Valuations",
   "t": "<0>✕</0> Sekundärmarkt-Bewertungen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "5dc56b9aab618672": {
+  "src": "age",
+  "t": "age",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "5e1cbf588e375461": {
+  "src": "The data dictionary, a README with the edition's row counts and coverage, and the commercial license.",
+  "t": "Das Datenwörterbuch, eine README mit den Zeilenzahlen und der Abdeckung der Edition sowie die kommerzielle Lizenz.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "5e43d6bba8cb4d73": {
   "src": "Data Sources",
@@ -635,6 +1037,36 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "60bccdfb3855c442": {
+  "src": "Clean bottling names, spirit types, ABV, stated bottle volumes and barcodes, to match a back-bar inventory or a point-of-sale catalog to one record per bottling.",
+  "t": "Bereinigte Namen der Abfüllungen, Spirituosentypen, Alkoholgehalt, angegebene Flaschenvolumen und Barcodes, um einen Barbestand oder einen Kassenkatalog einem Datensatz pro Abfüllung zuzuordnen.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "61b62c69d1d6365d": {
+  "src": "Spirit type",
+  "t": "Spirituosentyp",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "62181996079bbf93": {
+  "src": "Canonical bottling name (Latin script, cleaned)",
+  "t": "Kanonischer Name der Abfüllung (lateinische Schrift, bereinigt)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "6262ad52f44ff1a1": {
+  "src": "Distilleries",
+  "t": "Brennereien",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "638d14961aa552f4": {
+  "src": "Which license covers the full dataset and the free sample?",
+  "t": "Welche Lizenz gilt für den vollständigen Datensatz und für die kostenlosen Beispieldaten?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "63a51e68fffd568e": {
   "src": "Producers &amp; Brands",
   "t": "Hersteller &amp; Marken",
@@ -647,11 +1079,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "65ba00e95e60fb89": {
+  "src": "Column",
+  "t": "Spalte",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "660d634b148b7383": {
   "src": "Distillery directory",
   "t": "Brennereiverzeichnis",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "675a8a878ee9dffd": {
+  "src": "Edition {0} • {1} Integrated Data Sources",
+  "t": "Edition {0} • {1} integrierte Datenquellen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "685e80366130387c": {
+  "src": "float",
+  "t": "float",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "6ae999552a0d2dca": {
+  "src": "name",
+  "t": "name",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "6af3d6ee0194c6f5": {
   "src": "Request the <0>Full Dataset</0>",
@@ -683,6 +1139,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-02"
  },
+ "6cb2eafd3fb36c4a": {
+  "src": "The full dataset carries the WhiskyDB commercial license: one organization, internal use and use inside your own products, no resale or redistribution of the data as a standalone product. The free sample and the documentation are CC BY-NC {0}, and the cask and flavor taxonomies are CC BY {1}. Records from Open Food Facts (ODbL) and Wikipedia (CC BY-SA) keep their upstream attribution and share-alike terms.",
+  "t": "Für den vollständigen Datensatz gilt die kommerzielle Lizenz von WhiskyDB: eine Organisation, interne Nutzung und Nutzung in Ihren eigenen Produkten, kein Weiterverkauf und keine Weitergabe der Daten als eigenständiges Produkt. Die kostenlosen Beispieldaten und die Dokumentation stehen unter CC BY-NC {0}, die Fass- und Aromataxonomien unter CC BY {1}. Datensätze aus Open Food Facts (ODbL) und Wikipedia (CC BY-SA) behalten ihre ursprünglichen Bedingungen zu Namensnennung und Weitergabe unter gleichen Bedingungen.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "6d2f038fcf5de75a": {
   "src": "Standard Catalog License",
   "t": "Standard-Kataloglizenz",
@@ -694,6 +1156,18 @@
   "t": "Quelle",
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
+ },
+ "6f9303985662fb8a": {
+  "src": "{0}: the {1}-table relational build, and {2}, a portable SQL dump of it.",
+  "t": "{0}: die relationale Datenbank mit {1} Tabellen, und {2}, ein portabler SQL-Dump davon.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "703d8b75ddd5d2b6": {
+  "src": "Only the {0} of {1} bottlings whose ABV is stated by the source (the US label, the producer, the Open Food Facts record or the product name; a stated {2} included) are counted. The rest carry the documented {3} default (the US/EU minimum for whisky; flavoured whiskies, whisky specialties and liqueurs can be lower), because the source states no ABV or because their US label has not been read yet, and are excluded here. Types with fewer than {4} stated ABVs are omitted from the table.",
+  "t": "Gezählt werden nur die {0} von {1} Abfüllungen, deren Alkoholgehalt die Quelle angibt (das US-Etikett, der Hersteller, der Open-Food-Facts-Eintrag oder der Produktname; ein angegebener Wert von {2} eingeschlossen). Die übrigen tragen den dokumentierten Standardwert {3} (das Minimum für Whisky in den USA und der EU; aromatisierte Whiskys, Whisky-Spezialitäten und Liköre können darunter liegen), weil die Quelle keinen Alkoholgehalt nennt oder ihr US-Etikett noch nicht gelesen wurde, und sind hier ausgeschlossen. Typen mit weniger als {4} angegebenen Werten fehlen in der Tabelle.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "7053ce96c866710c": {
   "src": "Malt",
@@ -737,6 +1211,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7230d14dad106b2b": {
+  "src": "{0} months, {1} → {2}",
+  "t": "{0} Monate, {1} → {2}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "726b5a3f89c0c698": {
   "src": "Try a lower minimum age, or pick 'All Sources' and 'All Sizes'.",
   "t": "Wählen Sie ein niedrigeres Mindestalter oder „Alle Quellen“ und „Alle Größen“.",
@@ -749,6 +1229,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-02"
  },
+ "7318c1d4e0a69ae5": {
+  "src": "Distilleries in the auction index",
+  "t": "Brennereien im Auktionsindex",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "733f3c0972140f94": {
   "src": "The free sample could not be loaded here. Get it from GitHub:",
   "t": "Die kostenlosen Beispieldaten konnten hier nicht geladen werden. Laden Sie sie von GitHub herunter:",
@@ -760,6 +1246,12 @@
   "t": "Maischerezeptur",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "73941d493a6b3b3c": {
+  "src": "MARKET STATISTICS · SNAPSHOT {0}",
+  "t": "MARKTSTATISTIK · SNAPSHOT {0}",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "73c1f837b40f47c3": {
   "src": "Buy the dataset · {0} one-time",
@@ -785,6 +1277,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
  },
+ "75971760bcd47d93": {
+  "src": "Where a distillery stands, a company's headquarters or where a brand's whisky is made, as a source states it; Global when the dataset has no single stated country, never a country the product is only sold in",
+  "t": "Wo eine Brennerei steht, der Hauptsitz eines Unternehmens oder wo der Whisky einer Marke hergestellt wird, wie eine Quelle es angibt; Global, wenn der Datensatz kein einzelnes angegebenes Land hat, nie ein Land, in dem das Produkt nur verkauft wird",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "76765457e071c90f": {
   "src": "Tell us who you are and which tier you need — we reply from our desk within {0} business day with delivery and payment details.",
   "t": "Sagen Sie uns, wer Sie sind und welche Stufe Sie benötigen — wir antworten innerhalb von {0} Werktag mit Liefer- und Zahlungsdetails.",
@@ -796,6 +1294,12 @@
   "t": "Einheitenumrechnung",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "76dd6844dd1725ff": {
+  "src": "<0>Source.</0> The full WhiskyDB snapshot of {1}, built entirely from open sources: the US TTB COLA label registry, UK Companies House, the EU eAmbrosia GI register, Open Food Facts, Wikipedia and WhiskyHunter's open auction statistics. Every row carries a provenance ledger entry; see <2>Sources &amp; licenses</2>.",
+  "t": "<0>Quelle.</0> Der vollständige WhiskyDB-Snapshot vom {1}, vollständig aus offenen Quellen erstellt: dem US-Etikettenregister TTB COLA, UK Companies House, dem EU-Register der geografischen Angaben eAmbrosia, Open Food Facts, Wikipedia und den offenen Auktionsstatistiken von WhiskyHunter. Jede Zeile hat einen Eintrag im Herkunftsregister; siehe <2>Quellen &amp; Lizenzen</2>.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "791bb6b7807838b6": {
   "src": "Alcohol by Volume (ABV)",
@@ -814,6 +1318,12 @@
   "t": "Enterprise-Release {0} • {1} integrierte Datenquellen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "79ed4565405eaf3d": {
+  "src": "Bottlings linked to the auction index",
+  "t": "Mit dem Auktionsindex verknüpfte Abfüllungen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "7a781a5397cca9df": {
   "src": "All Ages",
@@ -851,11 +1361,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7d3676f5dd3270d8": {
+  "src": "Decade",
+  "t": "Jahrzehnt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7d3fedfeb8992d35": {
   "src": "Geographical determination and regional water/mash lineage located in {0}, {1}.",
   "t": "Geografische Bestimmung und regionale Herkunft von Wasser und Maische, Standort: {0}, {1}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "7d8465149137a26a": {
+  "src": "There is no hosted API: you load the files into your own database, warehouse or app. The one-time purchase delivers the current edition; the subscription delivers each monthly refresh automatically while it is active.",
+  "t": "Es gibt keine gehostete API: Sie laden die Dateien in Ihre eigene Datenbank, Ihr Data Warehouse oder Ihre App. Der einmalige Kauf liefert die aktuelle Edition; das Abonnement liefert jede monatliche Aktualisierung automatisch, solange es aktiv ist.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "7e064b145abeb16d": {
   "src": "<0>✓</0> SQLite + CSV Snapshots",
@@ -863,11 +1385,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7e0ed23d43f56a7e": {
+  "src": "{0} and {1}, as above, plus {2} for brand ownership (for example Lagavulin → Diageo).",
+  "t": "{0} und {1} wie oben, dazu {2} für die Markeneigentümer (zum Beispiel Lagavulin → Diageo).",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "7e439c353ec807e1": {
+  "src": "On this page",
+  "t": "Auf dieser Seite",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7ea41a3a0471ac0f": {
   "src": "Its record is attributed to {0}; no individual bottlings are catalogued for it in this public sample.",
   "t": "Der Eintrag wird {0} zugeordnet; in diesen öffentlichen Beispieldaten sind dafür keine einzelnen Abfüllungen katalogisiert.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "7f112fb99ef3a808": {
+  "src": "Survival of UK whisky companies",
+  "t": "Überleben britischer Whisky-Unternehmen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "7f2ee034963cf0aa": {
   "src": "Exact ABV ({0} ABV), Age Statement (No Age Statement (NAS)), bottle volume ({1}), and secondary market ledger.",
@@ -881,6 +1421,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7f8be64559e0b964": {
+  "src": "Auction history",
+  "t": "Auktionshistorie",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "7fd7705b59f0acf3": {
+  "src": "A relational whisky and whiskey dataset: bottlings, the producers and brands behind them, and a monthly auction index per distillery.",
+  "t": "Ein relationaler Whisky- und Whiskey-Datensatz: Abfüllungen, die Hersteller und Marken dahinter und ein monatlicher Auktionsindex pro Brennerei.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "8052c2a5bb7dbee6": {
   "src": "Sources &amp; Licenses",
   "t": "Quellen &amp; Lizenzen",
@@ -893,11 +1445,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "80e13549b47a4dfc": {
+  "src": "Coverage",
+  "t": "Abdeckung",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "8135fd91fef59926": {
   "src": "WhiskyDB — Canonical Global Fine Spirits Catalog · <0>License Enterprise Dataset ({1})</0>",
   "t": "WhiskyDB — Kanonischer globaler Katalog für Premium-Spirituosen · <0>Enterprise-Datensatz lizenzieren ({1})</0>",
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
+ },
+ "816139304039f012": {
+  "src": "Age statement in years; empty when the bottling has no age statement or the source states none.",
+  "t": "Altersangabe in Jahren; leer, wenn die Abfüllung keine Altersangabe trägt oder die Quelle keine nennt.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "8170302d9e9867dc": {
   "src": "Bottle Size",
@@ -905,17 +1469,53 @@
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
  },
+ "8185715ab314d4b9": {
+  "src": "<0>{1}</0> of producers with a known founding year were founded in {2} or later, {3} companies in under two decades, against {4} founded before {5}.",
+  "t": "<0>{1}</0> der Hersteller mit bekanntem Gründungsjahr wurden {2} oder später gegründet, {3} Unternehmen in weniger als zwei Jahrzehnten, gegenüber {4}, die vor {5} gegründet wurden.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "81aa11bba5f020ee": {
+  "src": "Bottling strength",
+  "t": "Abfüllstärke",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "81d0d6b762d6810e": {
+  "src": "{0} distilleries, {1} distillery-months ({2} across all {3} auction distilleries)",
+  "t": "{0} Brennereien, {1} Brennerei-Monate ({2} über alle {3} Auktionsbrennereien)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "81ef1cf7ffd235d0": {
   "src": "Distillery directory — WhiskyDB",
   "t": "Brennereiverzeichnis — WhiskyDB",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "81f5deeb08264fb2": {
+  "src": "Get the full dataset ({0}) →",
+  "t": "Vollständigen Datensatz erhalten ({0}) →",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "8200409b9422739e": {
   "src": "Showing <0>{1}</0> verified canonical records",
   "t": "<0>{1}</0> verifizierte kanonische Einträge werden angezeigt",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "820215c23b35efd4": {
+  "src": "UK company survival",
+  "t": "Überleben britischer Unternehmen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "82c668bfeed8a714": {
+  "src": "Monthly refresh subscription",
+  "t": "Abonnement mit monatlicher Aktualisierung",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "8394509a3ae15408": {
   "src": "Mash bills come only from producer-published specifications, and exist for a handful of bottlings. Cask links are either producer-published or derived by rule: a whole-word cask keyword in the bottling name (such as Sherry or Port), or the US legal requirement that bourbon and rye whiskey mature in new charred oak ({0} CFR {1}). Every bottling, producer, cask-link, mash-bill, tasting-note and price row carries a source ID into the data_sources provenance ledger (primary_source_id on spirits, source_id elsewhere). Apart from the documented ABV and bottle-volume defaults, an age statement, mash bill or cask link that no source states stays empty rather than guessed.",
@@ -935,6 +1535,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "8467c0d99c7925d9": {
+  "src": "Countries",
+  "t": "Länder",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "85fb546888be08ca": {
   "src": "A provenance-tracked structured database of fine spirits, their producers and brands, and distillery-level auction indices. Built for developers, analysts, and beverage platforms.",
   "t": "Eine strukturierte Datenbank mit nachverfolgter Herkunft für Premium-Spirituosen, ihre Hersteller und Marken sowie Auktionsindizes auf Brennereiebene. Entwickelt für Entwickler, Analysten und Getränkeplattformen.",
@@ -952,6 +1558,12 @@
   "t": "🤗 Sample Explorer ausprobieren",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "86cdd5de94a22d80": {
+  "src": "Across the {0} distilleries with auction results in both {1} and {2}, the mean winning bid rose from <3>{4}</3> in {5} to a peak of <6>{7}</6> in {8}, a {9} increase. It has since eased <10>{11}</10> to {12} in {13} (Jan to Nov), still {14} its {15} level. The single strongest month was {16} at {17}.",
+  "t": "Bei den {0} Brennereien mit Auktionsergebnissen sowohl in {1} als auch in {2} stieg das mittlere Höchstgebot von <3>{4}</3> in {5} auf einen Höchststand von <6>{7}</6> in {8}, ein Anstieg um {9}. Seitdem ist es um <10>{11}</10> auf {12} in {13} (Januar bis November) zurückgegangen und liegt damit noch {14} dem Niveau von {15}. Der stärkste einzelne Monat war {16} mit {17}.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "86e2352464ef638c": {
   "src": "{0} ml",
@@ -971,6 +1583,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "879e32326c521796": {
+  "src": "Year",
+  "t": "Jahr",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "882d960fde98ae6f": {
+  "src": "What formats does the full dataset come in, and is there an API?",
+  "t": "In welchen Formaten wird der vollständige Datensatz geliefert, und gibt es eine API?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "88707ffd355c4348": {
   "src": "Producer-Published",
   "t": "Vom Hersteller veröffentlicht",
@@ -982,6 +1606,18 @@
   "t": "Wie wir unübersichtliche öffentliche Webregister und verstreute Marktdaten in saubere, relationale Datensätze auf institutionellem Niveau überführen.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "88bafe8a09a2171b": {
+  "src": "Whisky in numbers: a {0} to {1} auction price index of {2} distilleries, spirit types, ABV and producer countries from {3} bottlings. Free to cite.",
+  "t": "Whisky in Zahlen: Auktionspreisindex {0} bis {1} über {2} Brennereien, Spirituosentypen, Alkoholgehalt und Herstellerländer aus {3} Abfüllungen. Frei zitierbar.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "88cf09d4ce4afe0f": {
+  "src": "Stable primary key",
+  "t": "Stabiler Primärschlüssel",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "88dfbfc29bf4b22e": {
   "src": "Get the dataset",
@@ -1007,11 +1643,41 @@
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
  },
+ "8a350acdc3ea7497": {
+  "src": "<0>The auction index is a market index.</0> Each value is a distillery-level mean winning bid for one month, never the price of a specific bottle. Yearly figures average the distilleries equally so a distillery with many linked bottlings does not dominate.",
+  "t": "<0>Der Auktionsindex ist ein Marktindex.</0> Jeder Wert ist ein mittleres Höchstgebot pro Brennerei für einen Monat, nie der Preis einer bestimmten Flasche. Die Jahreszahlen gewichten die Brennereien gleich, damit eine Brennerei mit vielen verknüpften Abfüllungen nicht dominiert.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "8a5fc2ee9a02d4c3": {
+  "src": "Type is normalized by keyword from the class on the US label filing, or from the product record's category and name; where no more specific type is recognised it becomes Whisky, so a few records that name, for example, Canadian or American single malt whisky are counted as Whisky. The catalogue is built from US federal label approvals (TTB COLA), Open Food Facts and curated producer data, so it over-represents spirits sold in the United States. Flavoured whiskies and whisky liqueurs are counted only where a source states it (the class or statement on the US label, the Open Food Facts record's own text, or a reviewed source), so both counts are lower bounds; a flavour in a product name alone is not counted. Bottlings whose label or record states under {0} ABV (ready-to-drink mixes, cocktail shots) are removed after review; a label first read below {1} in a monthly refresh stays until the next manual pass.",
+  "t": "Der Typ wird per Schlüsselwort aus der Klasse der US-Etikettenanmeldung oder aus Kategorie und Namen des Produkteintrags normalisiert; wird kein genauerer Typ erkannt, wird daraus Whisky, sodass einige Einträge, die etwa kanadischen Whisky oder American Single Malt nennen, als Whisky gezählt werden. Der Katalog beruht auf den US-Bundeszulassungen für Etiketten (TTB COLA), Open Food Facts und kuratierten Herstellerdaten und ist daher bei Spirituosen, die in den Vereinigten Staaten verkauft werden, überrepräsentiert. Aromatisierte Whiskys und Whiskyliköre werden nur gezählt, wo eine Quelle es angibt (die Klasse oder Angabe auf dem US-Etikett, der eigene Text des Open-Food-Facts-Eintrags oder eine geprüfte Quelle), beide Zahlen sind also Untergrenzen; ein Aroma allein im Produktnamen wird nicht gezählt. Abfüllungen, deren Etikett oder Eintrag unter {0} Alkoholgehalt angibt (trinkfertige Mischungen, Cocktail-Shots), werden nach Prüfung entfernt; ein Etikett, das bei einer monatlichen Aktualisierung erstmals unter {1} gelesen wird, bleibt bis zur nächsten manuellen Prüfung.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "8add4842f71335dd": {
+  "src": "A barcode or US label ID on {0} of bottlings for scan-to-identify, with a link to the producer or brand and its country where a source states one.",
+  "t": "Ein Barcode oder eine US-Etiketten-ID bei {0} der Abfüllungen zum Identifizieren per Scan, mit einer Verknüpfung zum Hersteller oder zur Marke und deren Land, wo eine Quelle es angibt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "8ae1144878ecabc5": {
   "src": "WhiskyDB Global Fine Spirits Catalog &amp; Valuations",
   "t": "WhiskyDB – globaler Katalog &amp; Bewertungen für Premium-Spirituosen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "8b76649154280aa6": {
+  "src": "The whisky auction price index",
+  "t": "Der Whisky-Auktionspreisindex",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "8bfd6f1823e7d87e": {
+  "src": "Both cost {0} and deliver the same catalog under the same commercial license. The one-time purchase is the current edition, a ZIP you download right after Stripe checkout. The subscription, {1} per month, delivers each monthly refresh automatically while it is active; editions you downloaded stay licensed if you cancel. Annual billing is available on request through the contact form.",
+  "t": "Beide kosten {0} und liefern denselben Katalog unter derselben kommerziellen Lizenz. Der einmalige Kauf ist die aktuelle Edition, ein ZIP, das Sie direkt nach dem Stripe-Checkout herunterladen. Das Abonnement, {1} pro Monat, liefert jede monatliche Aktualisierung automatisch, solange es aktiv ist; heruntergeladene Editionen bleiben lizenziert, wenn Sie kündigen. Jährliche Abrechnung ist auf Anfrage über das Kontaktformular möglich.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "8d8e91832a29eea4": {
   "src": "<0>✓</0> {1}-Record Curated Sample",
@@ -1030,6 +1696,12 @@
   "t": "Rückerstattungsrichtlinie",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "8e68b3e5af636475": {
+  "src": "country",
+  "t": "country",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "8e6f7dbecc03a31d": {
   "src": "<0>✓</0> Kaggle CSV &amp; Parquet Dumps",
@@ -1061,11 +1733,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "900a7943a2398ad3": {
+  "src": "spirits: one row per bottling",
+  "t": "spirits: eine Zeile pro Abfüllung",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "905794346fdbf6e2": {
+  "src": "One purchase covers one organization. You may use the data internally for any lawful purpose, including analysis, research and ML training; build it into your own applications, products and services, commercial ones included, as long as the dataset itself is not the product being resold; and publish derivative works such as charts, models, aggregate statistics and app features. You may not resell, sublicense or redistribute the dataset, or a substantial part of it, as a standalone data product, or share the download files outside your organization. Editions you downloaded while licensed stay licensed; a lapsed subscription only ends access to new editions. For several entities or for redistribution, use the <0>contact form</0>.",
+  "t": "Ein Kauf gilt für eine Organisation. Sie dürfen die Daten intern für jeden rechtmäßigen Zweck nutzen, einschließlich Analyse, Forschung und ML-Training; sie in Ihre eigenen Anwendungen, Produkte und Dienste einbauen, auch kommerzielle, solange nicht der Datensatz selbst das weiterverkaufte Produkt ist; und abgeleitete Werke wie Diagramme, Modelle, aggregierte Statistiken und App-Funktionen veröffentlichen. Sie dürfen den Datensatz oder einen wesentlichen Teil davon nicht als eigenständiges Datenprodukt weiterverkaufen, unterlizenzieren oder weitergeben und die Download-Dateien nicht außerhalb Ihrer Organisation teilen. Editionen, die Sie während der Lizenz heruntergeladen haben, bleiben lizenziert; ein abgelaufenes Abonnement beendet nur den Zugang zu neuen Editionen. Für mehrere Organisationen oder für eine Weitergabe nutzen Sie das <0>Kontaktformular</0>.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "91fcc82aef3c3e87": {
   "src": "Rye",
   "t": "Roggen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "920e874637e29c93": {
+  "src": "Bottlings",
+  "t": "Abfüllungen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "922acd282cc0f3bb": {
   "src": "Source:",
@@ -1079,6 +1769,18 @@
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
  },
+ "9297913eea881537": {
+  "src": "Copy snippet",
+  "t": "Snippet kopieren",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "93c4ffbe79a8cde8": {
+  "src": "Founding years come from UK Companies House Corporate Registry (OGL) ({0}); WhiskyDB Curated Seed (producer-published) ({1}). Companies House supplies incorporation dates of UK whisky-related companies, so the recent decades reflect UK company formation and long-established distilleries are under-counted. Read this as a UK registration signal, not a global census.",
+  "t": "Die Gründungsjahre stammen aus UK Companies House Corporate Registry (OGL) ({0}); WhiskyDB Curated Seed (producer-published) ({1}). Companies House liefert die Gründungsdaten britischer Whisky-Unternehmen, sodass die jüngeren Jahrzehnte britische Unternehmensgründungen widerspiegeln und alteingesessene Brennereien untererfasst sind. Lesen Sie dies als Signal britischer Eintragungen, nicht als weltweite Erhebung.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "962b18ca35a07dae": {
   "src": "Four Roses Single Barrel",
   "t": "Four Roses Single Barrel",
@@ -1091,11 +1793,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "971139a2f50f8513": {
+  "src": "WhiskyDB is a downloadable database of whisky and whiskey bottlings, the producers and brands behind them, and a monthly auction index per distillery. Edition {0} holds {1} bottlings and {2} producers and brands from {3} countries. It also keeps the {4} protected spirit appellations of the EU GI register; an appellation is a protected place of origin, not a company, so it is never counted as a producer. The data is built from {5} open sources, among them the US label registry (TTB COLA), Open Food Facts, Wikipedia, UK Companies House, the EU eAmbrosia register and WhiskyHunter auction statistics, and every bottling, producer, cask-link and price row names its source.",
+  "t": "WhiskyDB ist eine herunterladbare Datenbank mit Whisky- und Whiskey-Abfüllungen, den Herstellern und Marken dahinter und einem monatlichen Auktionsindex pro Brennerei. Die Edition {0} enthält {1} Abfüllungen und {2} Hersteller und Marken aus {3} Ländern. Sie führt außerdem die {4} geschützten Spirituosenbezeichnungen des EU-Registers der geografischen Angaben; eine solche Bezeichnung ist ein geschützter Herkunftsort, kein Unternehmen, und wird daher nie als Hersteller gezählt. Die Daten stammen aus {5} offenen Quellen, darunter das US-Etikettenregister (TTB COLA), Open Food Facts, Wikipedia, UK Companies House, das EU-Register eAmbrosia und die Auktionsstatistiken von WhiskyHunter, und jede Zeile zu Abfüllung, Hersteller, Fasszuordnung und Preis nennt ihre Quelle.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "97211a8888128314": {
+  "src": "What",
+  "t": "Was",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "989b2b58c54b370b": {
   "src": "Get the Data",
   "t": "Daten erhalten",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "98aaba5dcb55f7fd": {
+  "src": "price_benchmarks",
+  "t": "price_benchmarks",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "98fd9bb31dc495eb": {
+  "src": "Which distilleries command the highest prices",
+  "t": "Welche Brennereien die höchsten Preise erzielen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "99260be1d1e48220": {
   "src": "Showing <0>{1}</0> of <2>{3}</2> free-sample rows",
@@ -1133,6 +1859,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "9dabc4656ca4a7db": {
+  "src": "Whisky in numbers — WhiskyDB statistics {0}",
+  "t": "Whisky in Zahlen — WhiskyDB-Statistik {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "9dd62f355f9acc8c": {
+  "src": "Year the distillery or company was founded.",
+  "t": "Gründungsjahr der Brennerei oder des Unternehmens.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "9e5fa1e343400966": {
   "src": "The auction data is WhiskyHunter's monthly mean winning bid per distillery: {0} monthly distillery auction benchmarks for {1} distilleries, from {2} to {3}. They are distillery-level indices, never bottle prices; the data files repeat each one for every bottling linked to its distillery ({4} rows). The monthly refresh re-checks the source for new months: the {5} subscription delivers each refresh automatically, and the {6} one-time purchase delivers the current snapshot.",
   "t": "Die Auktionsdaten sind der monatliche mittlere Zuschlagspreis je Brennerei laut WhiskyHunter: {0} monatliche Auktions-Benchmarks der Brennereien für {1} Brennereien, von {2} bis {3}. Es sind Indizes auf Brennereiebene, niemals Flaschenpreise; die Datendateien wiederholen jeden Wert für jede Abfüllung, die mit der jeweiligen Brennerei verknüpft ist ({4} Zeilen). Die monatliche Aktualisierung prüft die Quelle erneut auf neue Monate: Das Abonnement für {5} liefert jede Aktualisierung automatisch, der einmalige Kauf für {6} liefert den aktuellen Snapshot.",
@@ -1150,6 +1888,12 @@
   "t": "+ Jahre alt",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "a061f41d6615fccd": {
+  "src": "<0>Coverage is uneven by design.</0> Open registries do not all publish every attribute. Every figure above names its denominator, so a percentage is always a share of the records that state that attribute, never of the whole catalogue. Blank fields are never guessed, and the documented {1} ABV fallback is excluded from every ABV figure.",
+  "t": "<0>Die Abdeckung ist bewusst ungleichmäßig.</0> Nicht alle offenen Register veröffentlichen jedes Merkmal. Jede Zahl oben nennt ihren Nenner, ein Prozentwert ist also immer ein Anteil der Datensätze, die dieses Merkmal angeben, nie des ganzen Katalogs. Leere Felder werden nie geraten, und der dokumentierte Standardwert {1} für den Alkoholgehalt ist aus allen Alkoholgehalt-Zahlen ausgeschlossen.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "a0d9bbad5f932ea5": {
   "src": "Pricing",
@@ -1169,17 +1913,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a27133afc761d4e8": {
+  "src": "Alcohol by volume (%); the full dataset's {0} says where it comes from (label, producer, Open Food Facts or product name), and the rest carry the documented {1} default",
+  "t": "Alkoholgehalt (%); {0} im vollständigen Datensatz gibt an, woher er stammt (Etikett, Hersteller, Open Food Facts oder Produktname), die übrigen tragen den dokumentierten Standardwert {1}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a2eeba8c03e556a5": {
   "src": "The world's most rigorous structured database for fine spirits, distilleries, mash bills, and market valuations. Built for developers, analysts, and institutional beverage platforms.",
   "t": "Die weltweit gründlichste strukturierte Datenbank für Premium-Spirituosen, Brennereien, Maischerezepturen und Marktbewertungen. Entwickelt für Entwickler, Analysten und institutionelle Getränkeplattformen.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a2fa90b7e4c1a235": {
+  "src": "volume_ml",
+  "t": "volume_ml",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a342718692e058ee": {
   "src": "auction valuations",
   "t": "Auktionsbewertungen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "a44fa04fe0fbed30": {
+  "src": "Producers",
+  "t": "Hersteller",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "a55a275aa676930d": {
   "src": "Terms",
@@ -1211,6 +1973,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a721e8f097b8255b": {
+  "src": "Distillery rankings",
+  "t": "Brennerei-Rangliste",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "a733b809d2f12334": {
+  "src": "Active",
+  "t": "Aktiv",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a74a3ac81c569262": {
   "src": "Each spirit record has a name, spirit type, ABV, bottle volume and a primary_source_id into the provenance ledger, and almost all carry a barcode or label ID and a distillery or producer link. Coverage is uneven, and stated plainly: {0} of the {1} spirits have an ABV other than {2}; the rest show {3}, either stated or the documented default for a source that states none. Bottle volume has documented defaults too: {4} mL on every US label-registry record, whose labels do not publish volume, and {5} mL on the curated seed rows and on Open Food Facts records without a stated quantity. Age statements are rare, and producer-published mash bills and flavor tags exist for only a handful of flagship bottlings.",
   "t": "Jeder Spirituoseneintrag hat einen Namen, einen Spirituosentyp, einen Alkoholgehalt, ein Flaschenvolumen und eine primary_source_id, die auf das Herkunftsregister verweist; fast alle haben zudem einen Barcode oder eine Etiketten-ID und eine Verknüpfung zu einer Brennerei oder einem Hersteller. Die Abdeckung ist ungleichmäßig, und wir sagen das offen: {0} der {1} Spirituosen haben einen anderen Alkoholgehalt als {2}; der Rest zeigt {3}, entweder von der Quelle angegeben oder als dokumentierter Standardwert, wenn die Quelle keinen angibt. Auch für das Flaschenvolumen gibt es dokumentierte Standardwerte: {4} ml bei allen Einträgen aus dem US-Etikettenregister, deren Etiketten kein Volumen angeben, und {5} ml bei den Zeilen aus WhiskyDB Curated Seed und bei Einträgen von Open Food Facts ohne angegebene Füllmenge. Altersangaben sind selten, und vom Hersteller veröffentlichte Maischerezepturen und Aroma-Tags gibt es nur für eine Handvoll bekannter Abfüllungen.",
@@ -1223,11 +1997,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a94b2c834677b409": {
+  "src": "Canonical bottling name (Latin script, cleaned).",
+  "t": "Kanonischer Name der Abfüllung (lateinische Schrift, bereinigt).",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a9533084454e90f1": {
   "src": "{0} is a whisky distillery catalogued in WhiskyDB, based in {1}.",
   "t": "{0} ist eine in WhiskyDB katalogisierte Whiskybrennerei mit Sitz in {1}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "aaf21c1b1064b29f": {
+  "src": "CSV and JSON exports of the spirits, distilleries and price benchmark tables.",
+  "t": "CSV- und JSON-Exporte der Tabellen für Spirituosen, Brennereien und Preis-Benchmarks.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "ab0a52e971ef76d0": {
   "src": "{0} is a whisky distillery catalogued in WhiskyDB, based in {1}, {2}.",
@@ -1259,11 +2045,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "ad176766977f6b09": {
+  "src": "What is the difference between the one-time purchase and the monthly subscription?",
+  "t": "Was ist der Unterschied zwischen dem einmaligen Kauf und dem Monatsabonnement?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ad25b466914e2cbe": {
   "src": "Mash Bill Lineage",
   "t": "Herkunft der Maischerezeptur",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ad5bccbeda556625": {
+  "src": "{0} stated by the source",
+  "t": "{0} laut Quelle angegeben",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "adbf7153b878569b": {
   "src": "Response time: <0>{1}</0> • Normalization: <2>{3}-Tier Active</2>",
@@ -1271,11 +2069,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "ae39c2c526c60bd3": {
+  "src": "Spirit type, such as Single Malt Scotch, Bourbon, Rye Whiskey, Irish Whiskey or Japanese Whisky.",
+  "t": "Spirituosentyp, etwa Single Malt Scotch, Bourbon, Rye Whiskey, Irish Whiskey oder Japanese Whisky.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ae559b20a1bb2b20": {
   "src": "japanese whisky",
   "t": "japanischer Whisky",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ae7db2cd8e8658cd": {
+  "src": "<0>Producers, not appellations.</0> The dataset also lists the {1} protected spirit appellations of the EU GI register. An appellation is a protected place of origin, not a company, so every producer figure on this page leaves them out; <2>data.json</2> reports them apart as {3}.",
+  "t": "<0>Hersteller, keine Herkunftsbezeichnungen.</0> Der Datensatz führt auch die {1} geschützten Spirituosenbezeichnungen des EU-Registers der geografischen Angaben. Eine solche Bezeichnung ist ein geschützter Herkunftsort, kein Unternehmen, daher lässt jede Herstellerzahl auf dieser Seite sie weg; <2>data.json</2> weist sie getrennt als {3} aus.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "af3942c4fd65ae01": {
   "src": "<0>✓</0> Mash Bill &amp; Cask Taxonomies",
@@ -1301,6 +2111,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "b08ae37ed0218a85": {
+  "src": "Snapshot",
+  "t": "Snapshot",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b0c1228fb51f96f2": {
   "src": "bourbon",
   "t": "bourbon",
@@ -1318,6 +2134,12 @@
   "t": "Für Getränke-Apps, Gastronomie-Software und E-Commerce.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "b23906b222836c01": {
+  "src": "Distillery",
+  "t": "Brennerei",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b2866551bac209fd": {
   "src": "Every single attribute in WhiskyDB includes an immutable foreign key linking to our `data_sources` audit table with exact HTTP endpoint URLs, access timestamps, and status codes. Never trust black-box scraping again.",
@@ -1343,11 +2165,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "b47d57b93982e4b9": {
+  "src": "Mean ABV",
+  "t": "Mittlerer Alkoholgehalt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b48aac8a13b1e220": {
   "src": "{0}: {1} at {2} ABV, No Age Statement (NAS), {3} ml bottle. Source: Open Food Facts / Open Drinks Facts…",
   "t": "{0}: {1} mit {2} Vol., ohne Altersangabe (NAS), {3}-ml-Flasche. Quelle: Open Food Facts / Open Drinks Facts…",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "b6c927e2b6479594": {
+  "src": "The current edition is {0}, published by the monthly refresh of {1}. Each monthly refresh queries the US label registry (TTB COLA) for new label approvals, reads label details as the registry's quota allows, adds new auction months from WhiskyHunter and derives the cask links again; the other sources are re-walked in manual full refreshes. The counts change with each edition, and the figures on this page are compared with the published statistics before the page is updated. Aggregate figures from the full database are on the <2>statistics page</2>.",
+  "t": "Die aktuelle Edition ist {0}, veröffentlicht mit der monatlichen Aktualisierung vom {1}. Jede monatliche Aktualisierung fragt das US-Etikettenregister (TTB COLA) nach neuen Etikettenzulassungen ab, liest Etikettendetails, soweit das Kontingent des Registers es erlaubt, ergänzt neue Auktionsmonate von WhiskyHunter und leitet die Fasszuordnungen neu ab; die übrigen Quellen werden bei manuellen Vollaktualisierungen neu durchlaufen. Die Zahlen ändern sich mit jeder Edition, und die Angaben auf dieser Seite werden mit den veröffentlichten Statistiken abgeglichen, bevor die Seite aktualisiert wird. Aggregierte Zahlen aus der vollständigen Datenbank finden Sie auf der <2>Statistikseite</2>.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "b6fbb66a4e09e631": {
+  "src": "It is a catalog and market-index dataset. It is strong on product identity (names, spirit types, barcodes and US label IDs), on producer breadth and on a long monthly auction history. It is not a tasting-notes dataset, and it holds no bottle prices: the auction figures are distillery-level indices. The field coverage below says what is filled and what is sparse, so you can check the fields you need before you buy.",
+  "t": "Es ist ein Katalog- und Marktindex-Datensatz. Seine Stärken sind die Produktidentität (Namen, Spirituosentypen, Barcodes und US-Etiketten-IDs), die Breite der Hersteller und eine lange monatliche Auktionshistorie. Es ist kein Datensatz für Tasting Notes, und er enthält keine Flaschenpreise: Die Auktionszahlen sind Indizes auf Brennereiebene. Die Feldabdeckung unten zeigt, was gefüllt und was lückenhaft ist, damit Sie die benötigten Felder vor dem Kauf prüfen können.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b72aba05cd972511": {
   "src": "single malt scotch",
@@ -1366,6 +2206,18 @@
   "t": "Behördendaten (FOIA)",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "b820f90cfcd3551f": {
+  "src": "Year the distillery or company was founded (full dataset)",
+  "t": "Gründungsjahr der Brennerei oder des Unternehmens (vollständiger Datensatz)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "b92f75eb8a131747": {
+  "src": "{0}: the provenance ledger, with each source's name, endpoint, license notes and access timestamp.",
+  "t": "{0}: das Herkunftsregister mit Name, Endpunkt, Lizenzhinweisen und Zugriffszeitstempel jeder Quelle.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b95d961276d9e980": {
   "src": "Public Domain",
@@ -1397,6 +2249,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "bcf06c61d53a6583": {
+  "src": "Last update and refresh schedule",
+  "t": "Letzte Aktualisierung und Aktualisierungsplan",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "be40f8b9e2a95f9c": {
   "src": "Featured Global Spirits determinations in WhiskyDB",
   "t": "Ausgewählte Spirituosenbestimmungen aus aller Welt in WhiskyDB",
@@ -1421,11 +2279,29 @@
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
  },
+ "bfcedd451056971b": {
+  "src": "{0} bottlings with an ABV stated by the source",
+  "t": "{0} Abfüllungen mit einem von der Quelle angegebenen Alkoholgehalt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "bffd991c9853b51c": {
   "src": "Public Research Sample",
   "t": "Öffentliche Beispieldaten für die Forschung",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "c1e8f5a90b920c4b": {
+  "src": "Free sample: spirits.csv",
+  "t": "Kostenlose Beispieldaten: spirits.csv",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c2536df43ba32d99": {
+  "src": "abv",
+  "t": "abv",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "c2cc9938a4dc46dc": {
   "src": "The {0} monthly distillery auction-price benchmarks ship inside the dataset. WhiskyDB is refreshed monthly by an automated pipeline: the {1} subscription delivers each refresh automatically, and the {2} one-time purchase delivers the current snapshot.",
@@ -1444,6 +2320,18 @@
   "t": "Whisky-Statistiken &amp; Auktionsindex",
   "by": "claude-fable-5-1",
   "at": "2026-09-17"
+ },
+ "c34e1af2fef9bc56": {
+  "src": "Download SVG",
+  "t": "SVG herunterladen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c3df2e271ff9e8fd": {
+  "src": "top {0} of {1} distilleries",
+  "t": "die besten {0} von {1} Brennereien",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "c425120876f1f551": {
   "src": "Spirits &amp; Bottlings",
@@ -1469,6 +2357,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "c678628ba118c868": {
+  "src": "What You Get and the <0>License</0>",
+  "t": "Was Sie erhalten und die <0>Lizenz</0>",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c71224b56624e2f6": {
+  "src": "Auction price index",
+  "t": "Auktionspreisindex",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c839345eb0abd103": {
   "src": "Every spirit record in WhiskyDB is normalized with exact ABV percentage, age statement, bottle volume in ml, standardized mash bill percentages (corn, rye, wheat, malted barley), precise cask maturation lineage (e.g. First-Fill Oloroso Sherry, Mizunara Oak), primary sensory tags, and distillery provenance.",
   "t": "Jeder Spirituoseneintrag in WhiskyDB ist normalisiert: exakter Alkoholgehalt in Prozent, Altersangabe, Flaschenvolumen in ml, standardisierte Anteile der Maischerezeptur (Mais, Roggen, Weizen, gemälzte Gerste), präzise Herkunft der Fassreifung (z. B. First-Fill Oloroso Sherry, Mizunara-Eiche), primäre sensorische Tags und Herkunft der Brennerei.",
@@ -1481,11 +2381,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "c9faf476698aabf7": {
+  "src": "{0}, {1} and {2}: producer-published grain compositions and standardized flavor tags, which exist for only a handful of flagship bottlings.",
+  "t": "{0}, {1} und {2}: vom Hersteller veröffentlichte Getreidezusammensetzungen und standardisierte Aromaangaben, die es nur für eine Handvoll Flaggschiff-Abfüllungen gibt.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ca2d104f69c2af86": {
   "src": "Your request is on its way to our desk. We'll reply to the address you provided with delivery and payment details shortly.",
   "t": "Ihre Anfrage ist auf dem Weg zu uns. Wir antworten in Kürze an die angegebene Adresse mit Liefer- und Zahlungsdetails.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ca4edf6f007a3853": {
+  "src": "{0} Statistics {1} — Auction Price Index | WhiskyDB",
+  "t": "{0}-Statistik {1}: Auktionspreisindex | WhiskyDB",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "caef8442e415b43f": {
+  "src": "ttb_id / ttb_class",
+  "t": "ttb_id / ttb_class",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "cb66d1c56290bd03": {
   "src": "Card, invoice, or crypto · Fulfilled manually within {0} business day · Direct desk: {1}",
@@ -1511,6 +2429,24 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "cc61d08a08beefa1": {
+  "src": "Edition {0}",
+  "t": "Edition {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "cc75838621fce0a5": {
+  "src": "Free sample: distilleries.csv",
+  "t": "Kostenlose Beispieldaten: distilleries.csv",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "cca7304f7a6cee84": {
+  "src": "Provenance-tracked catalog of whiskies and fine spirits: bottlings with type, ABV, volume and barcode, their producers and brands, rule-derived cask links, and distillery-level monthly auction indices (the WhiskyHunter mean winning bid per distillery and month, never bottle prices). Every bottling, producer, cask-link and price row names its source. The full dataset ships as a SQLite build with a SQL dump, CSV and JSON exports; a free CSV sample shows the schema.",
+  "t": "Katalog von Whiskys und Premium-Spirituosen mit nachverfolgter Herkunft: Abfüllungen mit Typ, Alkoholgehalt, Volumen und Barcode, ihre Hersteller und Marken, regelbasiert abgeleitete Fasszuordnungen und monatliche Auktionsindizes auf Brennereiebene (das mittlere Höchstgebot von WhiskyHunter pro Brennerei und Monat, nie Flaschenpreise). Jede Zeile zu Abfüllung, Hersteller, Fasszuordnung und Preis nennt ihre Quelle. Der vollständige Datensatz wird als SQLite-Datenbank mit SQL-Dump sowie CSV- und JSON-Exporten geliefert; kostenlose CSV-Beispieldaten zeigen das Schema.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ccf9bd42a05ae353": {
   "src": "Geographical Registry",
   "t": "Geografisches Register",
@@ -1522,6 +2458,30 @@
   "t": "Datensatz anfragen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ce69c2a72e6c7138": {
+  "src": "Records from Open Food Facts (ODbL) and Wikipedia (CC BY-SA) keep their upstream attribution and share-alike terms, and the source of each row says which applies. The free sample and the documentation are CC BY-NC {0}; the open cask and flavor taxonomies are CC BY {1} and may be used commercially with attribution.",
+  "t": "Datensätze aus Open Food Facts (ODbL) und Wikipedia (CC BY-SA) behalten ihre ursprünglichen Bedingungen zu Namensnennung und Weitergabe unter gleichen Bedingungen, und die Quelle jeder Zeile zeigt, welche gelten. Die kostenlosen Beispieldaten und die Dokumentation stehen unter CC BY-NC {0}; die offenen Fass- und Aromataxonomien stehen unter CC BY {1} und dürfen mit Namensnennung kommerziell genutzt werden.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "ce94049ea9cdebf7": {
+  "src": "{0} producers with a founding year",
+  "t": "{0} Hersteller mit Gründungsjahr",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "ceb92d6fb4078bed": {
+  "src": "Alcohol by volume (%); abv_source says whether the source states it or it is the documented {0} default.",
+  "t": "Alkoholgehalt (%); abv_source gibt an, ob die Quelle ihn nennt oder ob es der dokumentierte Standardwert {0} ist.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "cec3e9678ff0a30c": {
+  "src": "Embed this chart",
+  "t": "Dieses Diagramm einbetten",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "cf01481f626d5127": {
   "src": "Privacy",
@@ -1547,11 +2507,23 @@
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
  },
+ "d0a3e7f81a9885e9": {
+  "src": "type",
+  "t": "type",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "d0b7804e3674ee94": {
   "src": "The spirit rows of the free sample, loaded from <0>{1}</0> exactly as published. Filter them by spirit type, age statement, source and bottle size.",
   "t": "Die Spirituosenzeilen der kostenlosen Beispieldaten, geladen aus <0>{1}</0> genau so, wie sie veröffentlicht sind. Filtern Sie nach Spirituosentyp, Altersangabe, Quelle und Flaschengröße.",
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
+ },
+ "d0ba622270505f2f": {
+  "src": "Spirit types",
+  "t": "Spirituosentypen",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "d17cf2bdbae96b43": {
   "src": "Verified Spirits &amp; Determinations",
@@ -1570,6 +2542,12 @@
   "t": "Auktionsindex der Brennerei",
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
+ },
+ "d336b3a0bae55fc8": {
+  "src": "Mean winning bid (GBP)",
+  "t": "Mittleres Höchstgebot (GBP)",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "d38f15ac5c1bf944": {
   "src": "Normalized botanical and cask parameters for {0}: {1}, {2} ABV, No Age Statement (NAS), {3} volume, and secondary auction market tracking.",
@@ -1595,6 +2573,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "d4a308b8918e79dd": {
+  "src": "License terms",
+  "t": "Lizenzbedingungen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "d523ebbd10146cdf": {
+  "src": "Country",
+  "t": "Land",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "d57b8896eb9c67de": {
   "src": "George T. Stagg Barrel Proof Bourbon",
   "t": "George T. Stagg Barrel Proof Bourbon",
@@ -1606,6 +2596,12 @@
   "t": "{0} Jahre alt",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "d61bd6757677be49": {
+  "src": "Bottle volume in millilitres, only where the source states it; US label-registry records state none",
+  "t": "Flaschenvolumen in Millilitern, nur wo die Quelle es angibt; Datensätze aus dem US-Etikettenregister nennen keines",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "d66661dff4518c50": {
   "src": "Spirit directory",
@@ -1619,6 +2615,24 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "d8c190a5a07aa360": {
+  "src": "Whisky in numbers: auction price index and market statistics from WhiskyDB",
+  "t": "Whisky in Zahlen: Auktionspreisindex und Marktstatistik von WhiskyDB",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "d96fbed934876133": {
+  "src": "Suggested citation.",
+  "t": "Zitiervorschlag.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "db01d1757a6392bd": {
+  "src": "{0} cask styles · {1} flavor descriptors",
+  "t": "{0} Fassstile · {1} Aromabegriffe",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "dc22b6bbc937b9d6": {
   "src": "Every distillery in WhiskyDB, each with its mash bills, cask maturation ledger and bottlings.",
   "t": "Alle Brennereien in WhiskyDB, jeweils mit Maischerezepturen, Fassreifungsregister und Abfüllungen.",
@@ -1631,11 +2645,59 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "dc9884fb47a05a43": {
+  "src": "Standard Catalog, one-time",
+  "t": "Standard Catalog, einmalig",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "dc9a31ae4419d2ba": {
+  "src": "Producers founded",
+  "t": "Gegründete Hersteller",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "dddbe6429e016c47": {
+  "src": "Registrations",
+  "t": "Eintragungen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "de26f75a5e8fbb40": {
   "src": "{0} distillery in {1}, {2}: {3} bottling(s) in WhiskyDB — {4}. Source: {5}.",
   "t": "Brennerei {0} in {1}, {2}: {3} Abfüllung(en) in WhiskyDB — {4}. Quelle: {5}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "de39f4653e0c7009": {
+  "src": "Method, reuse and citation",
+  "t": "Methode, Weiterverwendung und Zitierung",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "deeafab90818e8ac": {
+  "src": "{0} Companies House records",
+  "t": "{0} Einträge bei Companies House",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "e026af958f4075f2": {
+  "src": "Spirits and bottlings",
+  "t": "Spirituosen und Abfüllungen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "e03dc8aef0903def": {
+  "src": "Monthly distillery auction index (mean winning bid) in GBP and USD.",
+  "t": "Monatlicher Auktionsindex pro Brennerei (mittleres Höchstgebot) in GBP und USD.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "e0a7cfbaabeab7ae": {
+  "src": "Fields and <0>Tables</0>",
+  "t": "Felder und <0>Tabellen</0>",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "e0ce59c1679f9385": {
   "src": "Transparent Commercial <0>Pricing</0>",
@@ -1655,11 +2717,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "e3363ee68c1a5b62": {
+  "src": "Spirit type, such as Single Malt Scotch, Bourbon, Rye Whiskey, Irish Whiskey or Japanese Whisky",
+  "t": "Spirituosentyp, etwa Single Malt Scotch, Bourbon, Rye Whiskey, Irish Whiskey oder Japanese Whisky",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "e338e8e3d1ddeb83": {
+  "src": "enum",
+  "t": "enum",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "e3893b356030893e": {
   "src": "Age Statement",
   "t": "Altersangabe",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "e404dd91be77043c": {
+  "src": "Region or locality as the source states it, such as Islay, Kentucky or a GI category",
+  "t": "Region oder Ort, wie die Quelle sie angibt, etwa Islay, Kentucky oder eine g.A.-Kategorie",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "e44c6755f0bf9426": {
   "src": "SPIRIT RECORD {0} · {1}",
@@ -1696,6 +2776,12 @@
   "t": "Yamazaki {0} Year Old",
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
+ },
+ "e9f44fb7aa32164b": {
+  "src": "Every bottling, producer and monthly auction benchmark with its provenance, as SQLite and CSV.",
+  "t": "Jede Abfüllung, jeder Hersteller und jeder monatliche Auktions-Benchmark mit Herkunft, als SQLite und CSV.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "e9f668b6105fdde0": {
   "src": "Cask Lineage",
@@ -1751,6 +2837,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "ec3f8202d06046f1": {
+  "src": "Producer countries",
+  "t": "Herstellerländer",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "ecb252044b5ea0f6": {
+  "src": "string",
+  "t": "string",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ecdbf6d88010af2a": {
   "src": "Free Sample",
   "t": "Kostenlose Beispieldaten",
@@ -1762,6 +2860,18 @@
   "t": "🔬 Brennereiregister prüfen",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ee7b87911e3d8f6a": {
+  "src": "The download is one ZIP with a SQLite database of {0} tables, a portable SQL dump, CSV and JSON exports of the spirits, distilleries and price benchmark tables, the data dictionary, a README with the edition's row counts and the commercial license. There is no hosted API: you load the files into your own database, warehouse or app.",
+  "t": "Der Download ist ein ZIP mit einer SQLite-Datenbank aus {0} Tabellen, einem portablen SQL-Dump, CSV- und JSON-Exporten der Tabellen für Spirituosen, Brennereien und Preis-Benchmarks, dem Datenwörterbuch, einer README mit den Zeilenzahlen der Edition und der kommerziellen Lizenz. Es gibt keine gehostete API: Sie laden die Dateien in Ihre eigene Datenbank, Ihr Data Warehouse oder Ihre App.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "eeea2d063475c010": {
+  "src": "The craft distilling boom",
+  "t": "Der Boom der Craft-Brennereien",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "f00386f153b43b49": {
   "src": "We combine producer-published spec sheets, government label filings (TTB COLA records), and verified historical distillery ledgers into an immutable provenance chain with source citations for every determination.",
@@ -1781,6 +2891,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
  },
+ "f0b724e334f3dd48": {
+  "src": "{0} bottlings",
+  "t": "{0} Abfüllungen",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f163279578cad184": {
   "src": "↻ Submit another request",
   "t": "↻ Weitere Anfrage senden",
@@ -1798,6 +2914,18 @@
   "t": "Lagavulin {0} Year Old {1}",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "f27e8cef8f6ed5b9": {
+  "src": "Row Counts and <0>Updates</0>",
+  "t": "Zeilenzahlen und <0>Aktualisierungen</0>",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "f33580d5b94f8ffd": {
+  "src": "The US label's ID and class as filed in the TTB COLA registry.",
+  "t": "Die ID und die Klasse des US-Etiketts, wie im TTB-COLA-Register eingereicht.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "f44d70019c19f1d6": {
   "src": "{0} whisky and whiskey bottlings from {1} distilleries — mash bills, cask lineages, {2} monthly auction benchmarks. SQLite + CSV, free sample.",
@@ -1817,11 +2945,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "f5cbdf6bfb51439b": {
+  "src": "Contents",
+  "t": "Inhalt",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f5d74bda68792bca": {
   "src": "A provenance-tracked structured database of fine spirits, distilleries and producers, and distillery-level auction indices. Built for developers, analysts, and beverage platforms.",
   "t": "Eine strukturierte Datenbank mit nachverfolgter Herkunft für Premium-Spirituosen, Brennereien und Hersteller sowie Auktionsindizes auf Brennereiebene. Entwickelt für Entwickler, Analysten und Getränkeplattformen.",
   "by": "claude-opus-5-5",
   "at": "2026-09-30"
+ },
+ "f5ef57ecc392bb28": {
+  "src": "Every column is documented in the <0>data dictionary</0>, and every source and its license in <1>SOURCES.md</1>.",
+  "t": "Jede Spalte ist im <0>Datenwörterbuch</0> dokumentiert, jede Quelle und ihre Lizenz in <1>SOURCES.md</1>.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "f67023958773c533": {
   "src": "Lagavulin {0} Year Old",
@@ -1841,6 +2981,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "f769ae8514ff55af": {
+  "src": "What the download contains",
+  "t": "Was der Download enthält",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f7730fd795067946": {
   "src": "Each spirit record has a name, spirit type, ABV, bottle volume and a source_id into the provenance ledger, and almost all carry a barcode or label ID and a distillery or producer link. Coverage is uneven, and stated plainly: {0} of the {1} spirits have an explicitly sourced ABV (the rest carry the documented {2} default), age statements are rare, and producer-published mash bills and flavor tags exist for only a handful of flagship bottlings.",
   "t": "Jeder Spirituoseneintrag hat einen Namen, einen Spirituosentyp, einen Alkoholgehalt, ein Flaschenvolumen und eine source_id, die auf das Herkunftsregister verweist; fast alle haben zudem einen Barcode oder eine Etiketten-ID und eine Verknüpfung zu einer Brennerei oder einem Hersteller. Die Abdeckung ist ungleichmäßig, und wir sagen das offen: {0} der {1} Spirituosen haben einen ausdrücklich von der Quelle angegebenen Alkoholgehalt (der Rest trägt den dokumentierten Standardwert von {2}), Altersangaben sind selten, und vom Hersteller veröffentlichte Maischerezepturen und Aroma-Tags gibt es nur für eine Handvoll bekannter Abfüllungen.",
@@ -1859,6 +3005,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "fa593dcaee666075": {
+  "src": "Recommendation engines, ML and RAG",
+  "t": "Empfehlungssysteme, ML und RAG",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "faaf12c7103b627b": {
+  "src": "{0} specific",
+  "t": "{0} spezifisch",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "fca80dc2e1e8593c": {
   "src": "Spirits Catalog",
   "t": "Spirituosenkatalog",
@@ -1876,6 +3034,18 @@
   "t": "Japan",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "fcf627b34a0a9278": {
+  "src": "Key into the {0} provenance ledger.",
+  "t": "Schlüssel in das Herkunftsregister {0}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "fe013220e32fc361": {
+  "src": "as stated",
+  "t": "laut Quelle",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "fe0a091fdbfb3e9c": {
   "src": "Products",

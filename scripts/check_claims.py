@@ -68,8 +68,14 @@ countries). They are deliberately coarse and true across editions, so --fix neve
 them: a floor the data no longer reaches is an error to lower by hand (the kaggle/ file then
 also needs the live Kaggle listing updated, which is the owner's call).
 
-Not in data.json, so still checked by hand: the "linked bottlings" count in README.md, the
-barcode and age-statement coverage, and the cask-mapping floor (1,200+).
+Not in data.json, so still checked by hand: the "linked bottlings" count in README.md and in
+the homepage's row-count table, the barcode and age-statement coverage (README and homepage),
+the cask-mapping floor (1,200+) and the taxonomy sizes (14 cask styles, 15 flavor descriptors).
+
+Homepage product sections (2026-11-28): the overview, the fields tables, the row-count table,
+the "last update" sentence and the Dataset JSON-LD (version, dateModified) state the edition,
+the counts, the refresh date (data.json "snapshot") and coverage figures; their RULES are
+grouped under "product-page sections", so --fix rewrites them with the rest after a refresh.
 
 Producers, not appellations (from the 2026.10 edition): the snapshot flags the 273 EU
 eAmbrosia GI appellation rows ("Official GI Producer - Cognac") with
@@ -169,6 +175,52 @@ RULES = [
          rf'stat-num">(?P<v>{NUM})</span>\s*<span class="stat-label">Producers &amp; Brands<', "producers"),
     rule("index.html", "hero Distillery Auction Benchmarks",
          rf'stat-num">(?P<v>{NUM})</span>\s*<span class="stat-label">Distillery Auction Benchmarks<', "price_distillery_months"),
+    # product-page sections (2026-11-28): hero badge, overview, fields, row counts + update date, Dataset JSON-LD
+    rule("index.html", "hero badge edition", rf"Edition (?P<v>{EDITION}) • 8 Integrated Data Sources", "edition"),
+    rule("index.html", "overview edition", rf"(?P<v>{EDITION}) holds (?:{NUM}) bottlings and ", "edition"),
+    rule("index.html", "overview bottlings", rf"holds (?P<v>{NUM}) bottlings and (?:{NUM}) producers and brands from ", "spirits"),
+    rule("index.html", "overview producers & brands", rf" bottlings and (?P<v>{NUM}) producers and brands from \d+\+ countries",
+         "producers"),
+    rule("index.html", "overview countries floor", r"producers and brands from (?P<v>\d+)\+ countries", "countries_floor"),
+    rule("index.html", "overview GI appellations", rf"It also keeps the (?P<v>{NUM}) protected spirit appellations",
+         "gi_appellations", optional=True),
+    # No month names in translated copy: a new last month would change the segment and leave the
+    # language copies of the homepage untranslated (and noindex) until it is translated again.
+    rule("index.html", "use cases auction distilleries", rf"monthly mean winning bid of (?P<v>{NUM}) auction distilleries from ",
+         "price_distilleries"),
+    rule("index.html", "use cases auction first year", r"auction distilleries from (?P<v>\d{4}) to \d{4}, for trend",
+         "first_year"),
+    rule("index.html", "use cases auction last year", r"auction distilleries from \d{4} to (?P<v>\d{4}), for trend",
+         "last_year"),
+    rule("index.html", "fields abv stated share", r"<td>(?P<v>\d+)% stated by the source</td>", "pct_abv"),
+    rule("index.html", "fields volume_ml coverage",
+         r'<td><code>volume_ml</code></td>.*?<td>(?P<v>\d+)%</td></tr>', "pct_volume", optional=True),
+    rule("index.html", "fields flavoured whiskies", rf"\((?P<v>{NUM}) flavoured whiskies and (?:{NUM}) whisky liqueurs, as a source",
+         "flavoured", optional=True),
+    rule("index.html", "fields whisky liqueurs", rf" flavoured whiskies and (?P<v>{NUM}) whisky liqueurs, as a source",
+         "liqueur", optional=True),
+    rule("index.html", "fields country coverage", r"<td>(?P<v>\d+)% specific</td>", "pct_country"),
+    rule("index.html", "fields founded_year coverage",
+         r'<td><code>founded_year</code></td>.*?<td>(?P<v>\d+)%</td></tr>', "pct_founded"),
+    rule("index.html", "counts table edition", rf"<th>Edition (?P<v>{EDITION})</th>", "edition"),
+    rule("index.html", "counts Spirits and bottlings", rf"<td>Spirits and bottlings</td><td>(?P<v>{NUM})</td>", "spirits"),
+    rule("index.html", "counts Producers and brands", rf"<td>Producers and brands</td><td>(?P<v>{NUM})</td>", "producers"),
+    rule("index.html", "counts GI appellations",
+         rf"<td>EU GI appellations, kept apart from producers</td><td>(?P<v>{NUM})</td>", "gi_appellations", optional=True),
+    rule("index.html", "counts distillery-month benchmarks",
+         rf"<td>Distillery-month auction benchmarks</td><td>(?P<v>{NUM})</td>", "price_distillery_months"),
+    rule("index.html", "counts auction distilleries",
+         rf"<td>Distilleries in the auction index</td><td>(?P<v>{NUM})</td>", "price_distilleries"),
+    rule("index.html", "counts auction rows",
+         rf"<td>Auction price rows, one per linked bottling per month</td><td>(?P<v>{NUM})</td>", "price_rows"),
+    rule("index.html", "counts auction months", rf"<td>Auction history</td><td>(?P<v>\d+) months, ", "months"),
+    rule("index.html", "counts auction range", r"<td>Auction history</td><td>\d+ months, (?P<v>\d{4}-\d{2} → \d{4}-\d{2})</td>",
+         "range_iso"),
+    rule("index.html", "update edition", rf"The current edition is (?P<v>{EDITION}), published by the monthly refresh",
+         "edition"),
+    rule("index.html", "update date", r"published by the monthly refresh of (?P<v>\d{4}-\d{2}-\d{2})\.", "snapshot_date"),
+    rule("index.html", "Dataset JSON-LD version", rf'"version": "(?P<v>{EDITION})"', "edition"),
+    rule("index.html", "Dataset JSON-LD dateModified", r'"dateModified": "(?P<v>\d{4}-\d{2}-\d{2})"', "snapshot_date"),
 
     # --- README.md: headline, badges, What's inside, field coverage, auction section, pricing ---
     rule("README.md", "headline spirits", rf"\*\*(?P<v>{NUM}) whiskies & fine spirits · ", "spirits"),
@@ -373,10 +425,12 @@ def expected_values(data):
         "range_long": f"{month(first)} → {month(last)}",
         "range_short": f"{month(first, True)} → {month(last, True)}",
         "years": f"{first.year}→{last.year}",
+        "range_iso": f"{first.year}-{first.month:02d} → {last.year}-{last.month:02d}",  # homepage counts table
         "first_year": str(first.year),
         "last_year": str(last.year),
         "years_url": f"{first.year}%E2%86%92{last.year}",
         "edition": f"{snap.year}.{snap.month:02d}",
+        "snapshot_date": data["snapshot"],  # the refresh date: homepage "last update" + Dataset dateModified
         "pct_abv": floor_pct(data["abv"]["denominator"], t["spirits"]),
         "pct_country": floor_pct(t["producers_with_country"], t["producers"]),
         "pct_founded": floor_pct(data["founded"]["denominator"], t["producers"]),
@@ -389,6 +443,7 @@ def expected_values(data):
         exp["pct_volume"] = floor_pct(t["volume_stated"], t["spirits"])
     if "gi_appellations" in t:  # data.json from a snapshot that flags the EU GI appellations
         exp["gi_floor"] = str(t["gi_appellations"] // 10 * 10)
+        exp["gi_appellations"] = grouped(t["gi_appellations"])  # exact count, homepage overview + counts table
     for key in ("flavoured", "liqueur"):  # data.json from a snapshot with spirits.style
         if key in t:
             exp[key] = grouped(t[key])

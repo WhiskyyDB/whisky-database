@@ -48,6 +48,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import section_links  # scripts/section_links.py, the portfolio copy: keeps #fragment arrivals on their section
+from seo_common import fit_desc, fit_title  # scripts/seo_common.py, the portfolio copy: TITLE_MAX / DESC_MAX
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 OUT_DIR = BASE_DIR / "stats"
@@ -647,9 +648,10 @@ def build_page(s, charts):
         ("abv", "Bottling strength"), ("countries", "Producer countries"), ("founded", "Founding decades"),
         ("uk-status", "UK company survival"), ("method", "Method, reuse and citation")])
 
-    title_tag = f"Whisky Statistics {snap[:4]} — Auction Price Index, Types, ABV | {BRAND}"
-    desc = (f"Whisky in numbers: a {f_year} to {l_year} auction price index across {s['lfl_n']} distilleries, distillery rankings, "
-            f"spirit types, ABV, producer countries and the craft boom, from {n(s['spirits'])} bottlings and {n(s['producers'])} producers. Free to cite and embed.")
+    # Within seo_common's TITLE_MAX / DESC_MAX (60 / 155): the longer descriptor is used only when it fits.
+    title_tag = fit_title(f"Whisky Statistics {snap[:4]}", ["Auction Price Index, Types, ABV", "Auction Price Index"], BRAND)
+    desc = fit_desc(f"Whisky in numbers: a {f_year} to {l_year} auction price index of {s['lfl_n']} distilleries, "
+                    f"spirit types, ABV and producer countries from {n(s['spirits'])} bottlings. Free to cite.")
     ld_article = json.dumps({
         "@context": "https://schema.org", "@type": "Article",
         "headline": "Whisky in numbers: auction price index and market statistics from WhiskyDB",
